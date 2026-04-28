@@ -30,9 +30,9 @@
 
 **表 5-2　用板式精馏塔进行精馏时设计方案的确定原则**
 
-![图片](https://pic3.zhimg.com/v2-17a40c261b25fdcf1472b7b2d871796a.webp)
+![图片](assets/images/v2-17a40c261b25fdcf1472b7b2d871796a-335dcaaae8.webp)
 
-![图片](https://pic4.zhimg.com/v2-88fa60efd8dbf31172b2cbeb5c784ca9.webp)
+![图片](assets/images/v2-88fa60efd8dbf31172b2cbeb5c784ca9-a18bb66a2a.webp)
 
 ### 5.2.2　塔板型式的选择
 
@@ -42,11 +42,11 @@
 
 **表 5-3　一些塔板的结构特点及应用场合**
 
-![图片](https://pic4.zhimg.com/v2-792940c4d3814642c240570f581dc37a.webp)
+![图片](assets/images/v2-792940c4d3814642c240570f581dc37a-b1d154c349.webp)
 
-![图片](https://pic2.zhimg.com/v2-6dda38dadf2cbf2ee1687fba514632ac.webp)
+![图片](assets/images/v2-6dda38dadf2cbf2ee1687fba514632ac-25d4a3ff5f.webp)
 
-![图片](https://pic3.zhimg.com/v2-ae4afca6aa367378d1be8d34b38f3a60.webp)
+![图片](assets/images/v2-ae4afca6aa367378d1be8d34b38f3a60-bfbf6c41eb.webp)
 
 （2）塔板型式的选择
 
@@ -54,7 +54,7 @@
 
 **表 5-4　板式塔的选取**
 
-![图片](https://pic4.zhimg.com/v2-3094542cae081fa6537ea2615dbc5f4d.webp)
+![图片](assets/images/v2-3094542cae081fa6537ea2615dbc5f4d-e181e59f5c.webp)
 
 注：A—不合适；B—尚可；C—合适；D—较满意；E—很好；F—最好。
 
@@ -62,7 +62,7 @@
 
 **表 5-5　筛板塔和浮阀塔的主要特点**
 
-![图片](https://pic1.zhimg.com/v2-c1ec0db1d6b5ddaa546d26f5987bb059.webp)
+![图片](assets/images/v2-c1ec0db1d6b5ddaa546d26f5987bb059-849c27dc7c.webp)
 
 ### 5.2.3　塔内件工艺结构尺寸的设计计算
 
@@ -76,11 +76,11 @@
 
 以单流型塔板为例（见图 5-2），其主要工艺尺寸有：
 
-![图片](https://pic2.zhimg.com/v2-4f26eddcceedf4fe1c7f2ad86ba21180.webp)
+![图片](assets/images/v2-4f26eddcceedf4fe1c7f2ad86ba21180-5e824b26d8.webp)
 
 **图 5-2　板面布置及主要尺寸**
 
-*r*=*D*/2-*W*<sub>c</sub>；*x*=*D*/2-（*W*<sub>d</sub>+*W*<sub>s</sub>）；![图片](https://pic3.zhimg.com/v2-2758571c5f4a9c404cfc24585cd94f5e.webp)
+*r*=*D*/2-*W*<sub>c</sub>；*x*=*D*/2-（*W*<sub>d</sub>+*W*<sub>s</sub>）；![图片](assets/images/v2-2758571c5f4a9c404cfc24585cd94f5e-dc9b96081b.webp)
 
 *H*<sub>T</sub>——板间距；
 
@@ -88,11 +88,11 @@
 
 *L*<sub>w</sub>——堰长；
 
-![图片](https://pic1.zhimg.com/v2-d5c897fd2677970abd9eabfb985a6739.webp)——出口（入口）堰高；
+![图片](assets/images/v2-d5c897fd2677970abd9eabfb985a6739-b19a7414f7.webp)——出口（入口）堰高；
 
-![图片](https://pic2.zhimg.com/v2-9b2bc53ec8fb745170f927047bd8aa01.webp)——出口（入口）安定区宽度；
+![图片](assets/images/v2-9b2bc53ec8fb745170f927047bd8aa01-1a20f2a94d.webp)——出口（入口）安定区宽度；
 
-![图片](https://pic1.zhimg.com/v2-d6847da3e2971d4671350aa2f2773491.webp)——降液管（受液盘）的宽度；
+![图片](assets/images/v2-d6847da3e2971d4671350aa2f2773491-c97221d9c1.webp)——降液管（受液盘）的宽度；
 
 *W*<sub>c</sub>——边缘区宽度；
 
@@ -102,9 +102,9 @@
 
 ① 开孔区　为塔板上的有效传质区域（图 5-2 中虚线以内的区域），其面积以*A*<sub>a</sub>表示。
 
-② 降液区　包括降液管面积*A*<sub>f</sub>和接收上一层塔板液体的受液盘面积![图片](https://pic2.zhimg.com/v2-dada7f470024140ffc20f64f5090fc36.webp)，对于垂直弓形降液管，![图片](https://pic4.zhimg.com/v2-e065392292938eb1e2f5bf40cf05a6f2.webp)。
+② 降液区　包括降液管面积*A*<sub>f</sub>和接收上一层塔板液体的受液盘面积![图片](assets/images/v2-dada7f470024140ffc20f64f5090fc36-cd53a032ae.webp)，对于垂直弓形降液管，![图片](assets/images/v2-e065392292938eb1e2f5bf40cf05a6f2-3a37b0906c.webp)。
 
-③ 安定区　在传质区与堰之间需设一无孔区，称为安定区。靠近入口堰的不开孔区为入口安定区，其宽度以![图片](https://pic1.zhimg.com/v2-dbdf5305a44f9b595f1af061c1beb5bb.webp)表示，可使降液管底部流出的清液能均匀地分布在整个塔板上，避免入口处因液压头引起的液体泄漏。靠近溢流堰的不开孔区为出口安定区，其宽度以*W*<sub>s</sub>表示，以避免大量泡沫进入降液管。安定区宽度是指堰与它最近一排孔的中心线之间的距离，一般情况下，*W*<sub>s</sub>=70～100mm，![图片](https://pic4.zhimg.com/v2-54a167d1e4e885557ee7511d9a8aef5a.webp)=50～100mm。对于筛板塔，*W*<sub>s</sub>常取 50～100mm，小塔取较小的值。对于浮阀塔，因阀孔直径较大，*W*<sub>s</sub>相对来说比较大一些，一般对分块式塔板取 80～110mm，对整块式塔板取 60～70mm。
+③ 安定区　在传质区与堰之间需设一无孔区，称为安定区。靠近入口堰的不开孔区为入口安定区，其宽度以![图片](assets/images/v2-dbdf5305a44f9b595f1af061c1beb5bb-2d57490373.webp)表示，可使降液管底部流出的清液能均匀地分布在整个塔板上，避免入口处因液压头引起的液体泄漏。靠近溢流堰的不开孔区为出口安定区，其宽度以*W*<sub>s</sub>表示，以避免大量泡沫进入降液管。安定区宽度是指堰与它最近一排孔的中心线之间的距离，一般情况下，*W*<sub>s</sub>=70～100mm，![图片](assets/images/v2-54a167d1e4e885557ee7511d9a8aef5a-48828ed077.webp)=50～100mm。对于筛板塔，*W*<sub>s</sub>常取 50～100mm，小塔取较小的值。对于浮阀塔，因阀孔直径较大，*W*<sub>s</sub>相对来说比较大一些，一般对分块式塔板取 80～110mm，对整块式塔板取 60～70mm。
 
 ④ 边缘区　塔板靠近塔壁部分需留出一圈边缘区域*W*<sub>c</sub>，供支持塔板边梁用，此区也称无效区。筛板塔一般取 50～60mm；浮阀塔，分块式塔板一般取 70～90mm，整块式为 55mm。
 
@@ -120,7 +120,7 @@
 
 ③ 开孔率*φ*　开孔率*φ*与筛孔直径*d*<sub>o</sub>、孔心距*t*及筛孔的排列等有关。在塔板上筛孔一般按等边三角形排列，此时开孔率*φ*只与筛孔直径*d*<sub>o</sub>和孔中心距*t*有关，参见图 5-2。
 
-![图片](https://pic1.zhimg.com/v2-790a873231297d3812bd43831ec1fc78.webp) 　　 （5-1）
+![图片](assets/images/v2-790a873231297d3812bd43831ec1fc78-e980e9661b.webp) 　　 （5-1）
 
 式中，*φ*为开孔率；*A*<sub>o</sub>为筛孔总面积，m<sup>2</sup>；*A*<sub>a</sub>为开孔区面积（鼓泡区面积或有效工作区面积，见图 5-2 并参考图 5-18），m<sup>2</sup>；*t*为孔中心距，mm；*d*<sub>o</sub>为筛孔直径，mm。
 
@@ -130,15 +130,15 @@
 
 ④ 筛孔数*n*的计算　可用下式估算
 
-![图片](https://pic2.zhimg.com/v2-3871e3bf73023782fb934cf5cdd51d82.webp) 　　 （5-2）
+![图片](assets/images/v2-3871e3bf73023782fb934cf5cdd51d82-b32e6c954f.webp) 　　 （5-2）
 
-![图片](https://pic4.zhimg.com/v2-56742191b6b1334319155cb771edac50.webp) 　　 （5-3）
+![图片](assets/images/v2-56742191b6b1334319155cb771edac50-2726ac521d.webp) 　　 （5-3）
 
 对单溢流型垂直弓形降液管，式（5-3）中的*x*'=*x*，此时
 
-![图片](https://pic4.zhimg.com/v2-4b377da7abdd553d727b4ed64ea2650d.webp) 　　 （5-4）
+![图片](assets/images/v2-4b377da7abdd553d727b4ed64ea2650d-8d4826000b.webp) 　　 （5-4）
 
-式中，*n*为筛孔数，个；*t*为孔中心距，m；*A*<sub>a</sub>为开孔区面积，![图片](https://pic3.zhimg.com/v2-505dedd8857b5a72610a9d19cc87d319.webp)，m；![图片](https://pic3.zhimg.com/v2-e6b0415923fa15d9b1be75a29f84c8f2.webp)，m；sin<sup>-1</sup>（*x*/*r*）为以弧度表示的反正弦函数；*W*<sub>d</sub>为堰宽，m；*W*<sub>s</sub>为安定区宽度，m。
+式中，*n*为筛孔数，个；*t*为孔中心距，m；*A*<sub>a</sub>为开孔区面积，![图片](assets/images/v2-505dedd8857b5a72610a9d19cc87d319-c2b73a3b89.webp)，m；![图片](assets/images/v2-e6b0415923fa15d9b1be75a29f84c8f2-8fd4609508.webp)，m；sin<sup>-1</sup>（*x*/*r*）为以弧度表示的反正弦函数；*W*<sub>d</sub>为堰宽，m；*W*<sub>s</sub>为安定区宽度，m。
 
 实际筛孔数应根据整块塔板和分块塔板绘图排列后确定。
 
@@ -148,17 +148,17 @@
 
 ② 初算阀孔数*n*　一般正常负荷情况下，希望浮阀是在刚全开时操作。试验结果表明此时阀孔动能因数*F*<sub>o</sub>为 8～12。
 
-![图片](https://pic2.zhimg.com/v2-4c9bb19d35b7d533cb2d1aa401312eb6.webp) 　　 （5-5）
+![图片](assets/images/v2-4c9bb19d35b7d533cb2d1aa401312eb6-c0f7d0b0f2.webp) 　　 （5-5）
 
 式中，*F*<sub>o</sub>为阀孔动能因数；*u*<sub>o</sub>为阀孔气速（=*V*<sub>s</sub>/*A*<sub>o</sub>），m/s；*ρ*<sub>V</sub>为气相密度，kg/m<sup>3</sup>。
 
-![图片](https://pic4.zhimg.com/v2-c488a5be5042fc10eac28a2a928be98e.webp) 　　 （5-6）
+![图片](assets/images/v2-c488a5be5042fc10eac28a2a928be98e-94e17f7ff6.webp) 　　 （5-6）
 
 式中，*n*为阀孔数；*V*<sub>h</sub>为气相流量，m<sup>3</sup>/h。
 
 ③ 阀孔的排列　阀孔一般按三角形排列，在三角形排列中又有顺排和叉排两种型式。一般认为叉排的效果较好，故采用叉排的较多，如图 5-3 所示。
 
-![图片](https://pic1.zhimg.com/v2-a08db4ed319e5329bb0037f635ded381.webp)
+![图片](assets/images/v2-a08db4ed319e5329bb0037f635ded381-a828a45061.webp)
 
 **图 5-3　浮阀塔盘系列塔盘板的开孔型式**
 
@@ -166,11 +166,11 @@
 
 在分块式塔板中，为便于塔板分块也可按等腰三角形排列。三角形的底边孔中心距*t*『固定为 75mm，三角形高度*h*有 65mm、70mm、80mm、90mm、100mm、110mm 几种，必要时还可以调整。系列中推荐使用的*h*值为 65mm、80mm 和 100mm。
 
-按等边三角形排列时 　　 ![图片](https://pic4.zhimg.com/v2-17cc7a65fdfa9f2b71d929ae98b12808.webp) 　　 （5-7）
+按等边三角形排列时 　　 ![图片](assets/images/v2-17cc7a65fdfa9f2b71d929ae98b12808-9295cfe97d.webp) 　　 （5-7）
 
-按等腰三角形排列时 　　 ![图片](https://pic3.zhimg.com/v2-cf7d9acc6f869d4a71856029a88f0dbf.webp) 　　 （5-8）
+按等腰三角形排列时 　　 ![图片](assets/images/v2-cf7d9acc6f869d4a71856029a88f0dbf-ec2a938002.webp) 　　 （5-8）
 
-式中，*t*为等边三角形排列时的阀孔中心距，m；*d*<sub>o</sub>为阀孔直径，m；*A*<sub>a</sub>为塔板上开孔区面积，m<sup>2</sup>；*A*<sub>o</sub>为开孔总面积![图片](https://pic3.zhimg.com/v2-1340c5d8967200ad7156e8c1a29d5231.webp)，m<sup>2</sup>；*t*『为等腰三角形排列时底边孔中心距，m；*h*为等腰三角形排列时的高，m；*n*为阀孔数。
+式中，*t*为等边三角形排列时的阀孔中心距，m；*d*<sub>o</sub>为阀孔直径，m；*A*<sub>a</sub>为塔板上开孔区面积，m<sup>2</sup>；*A*<sub>o</sub>为开孔总面积![图片](assets/images/v2-1340c5d8967200ad7156e8c1a29d5231-4b18ed2349.webp)，m<sup>2</sup>；*t*『为等腰三角形排列时底边孔中心距，m；*h*为等腰三角形排列时的高，m；*n*为阀孔数。
 
 根据计算得到的*t*（或*h*）值，圆整到恰当的推荐数值。
 
@@ -186,19 +186,19 @@
 
 板与板之间用管子支承，以保持一定的板间距，有定距管式和重叠式两种型式，参见图 5-4～ 图 5-6。
 
-![图片](https://pic3.zhimg.com/v2-73b1cd453860df9064d4f0084c41a3e1.webp)
+![图片](assets/images/v2-73b1cd453860df9064d4f0084c41a3e1-6a840f2e9e.webp)
 
 **图 5-4　定距管式塔盘**
 
 1—降液管；2—支座；3—密封填料；4—压紧装置；5—吊耳；6—塔盘圈；7—拉杆；8—定距管；9—塔盘板；10—压圈
 
-![图片](https://pic3.zhimg.com/v2-ece4212a99c8926196cb9048617f2e35.webp)
+![图片](assets/images/v2-ece4212a99c8926196cb9048617f2e35-1b62ea3bbc.webp)
 
 **图 5-5　拉杆定距管**
 
 1—螺母；2—垫圈；3—短管；4—拉杆；5—定距管；6—螺母；7—支座；8—塔体
 
-![图片](https://pic3.zhimg.com/v2-6c0a57fe83b846eb5b1643a2b56c3727.webp)
+![图片](assets/images/v2-6c0a57fe83b846eb5b1643a2b56c3727-4c944ea6c9.webp)
 
 **图 5-6　重叠式塔盘结构**
 
@@ -206,7 +206,7 @@
 
 ② 分块式塔板　当塔径大于 800mm 时，人已经可以进入塔内进行拆装和检修。塔板也可拆分成若干块通过人孔送入塔内。因此，大直径塔常用分块式塔板结构（见图 5-7），此时塔体也不必分成若干节。
 
-![图片](https://pic1.zhimg.com/v2-55c95cbf8bf0887d9b115aa826ba21ba.webp)
+![图片](assets/images/v2-55c95cbf8bf0887d9b115aa826ba21ba-91226353c4.webp)
 
 **图 5-7　单溢流型分块式塔盘**
 
@@ -214,17 +214,17 @@
 
 **表 5-6　塔板分块数与塔径的关系**
 
-![图片](https://pic2.zhimg.com/v2-1355cd4d3deb97ebe149434c55c06831.webp)
+![图片](assets/images/v2-1355cd4d3deb97ebe149434c55c06831-44219505ab.webp)
 
 塔板板面的分块与布置形式见图 5-8。
 
-![图片](https://pic1.zhimg.com/v2-2d937a03abe11e294bbbb4d9f1f9a2f1.webp)
+![图片](assets/images/v2-2d937a03abe11e294bbbb4d9f1f9a2f1-c988c99c81.webp)
 
 **图 5-8　单溢流型塔板分块示意**
 
 为拆装和检修方便，矩形板中有一块作通道板（见图 5-7 和图 5-9），各层塔板的通道最好开在同一垂直位置上，以利采光和装卸。
 
-![图片](https://pic4.zhimg.com/v2-bc805398539c2032b449eb0dd4622447.webp)
+![图片](assets/images/v2-bc805398539c2032b449eb0dd4622447-00b5ccdf5e.webp)
 
 **图 5-9　通道板**
 
@@ -232,7 +232,7 @@
 
 分块式塔板有自身梁式塔板结构和槽式塔板结构两种（见图 5-10）。
 
-![图片](https://pic4.zhimg.com/v2-2b7c8a58e9ee26269847e28c8211c580.webp)
+![图片](assets/images/v2-2b7c8a58e9ee26269847e28c8211c580-f10daceffc.webp)
 
 **图 5-10　分块式塔板**
 
@@ -246,11 +246,11 @@
 
 ③ 塔盘板的紧固件　根据人孔位置及检修要求，分块式塔盘板之间的连接分为上可拆连接和上、下均可拆连接两种。通常使用螺纹紧固件。常用的螺纹紧固件包括螺栓和椭圆垫板。上可拆连接结构如图 5-11 所示，上、下均可拆连接结构如图 5-12 所示，在图 5-12 中，从上或从下松开螺母，并将椭圆垫板转到虚线位置后，塔板 Ⅰ 即可自由取开。这种结构也常用于通道板与塔盘板的连接。
 
-![图片](https://pic1.zhimg.com/v2-26e0d8e7c42db436ba66cde54be0a9e7.webp)
+![图片](assets/images/v2-26e0d8e7c42db436ba66cde54be0a9e7-09ffb58638.webp)
 
 **图 5-11　上可拆的连接结构**
 
-![图片](https://pic3.zhimg.com/v2-c3aad0ce5ba5d68414d5aebe05f5cefe.webp)
+![图片](assets/images/v2-c3aad0ce5ba5d68414d5aebe05f5cefe-a690f5270c.webp)
 
 **图 5-12　上、下可拆的连接结构**
 
@@ -258,7 +258,7 @@
 
 塔盘板一般安放于焊在塔壁的支持圈上。塔盘板与支持圈的连接通常采用卡子，如图 5-13 所示，卡子由下卡（包括卡板及螺栓）、椭圆垫板及螺母等零件组成，拧紧螺母时，通过椭圆垫板和卡板，把塔盘板紧固在支持圈上。开在塔盘板上的卡子孔，应是长圆形的，这主要是考虑到补偿塔体圆度公差及塔盘板长度公差等因素。在塔盘板的连接中，为了避免因螺栓腐蚀生锈而拆卸困难，故规定螺栓材料为铬钢或铬镍不锈钢。
 
-![图片](https://pic1.zhimg.com/v2-6d6b6eb8fe7e473695ba24eb501dcd4b.webp)
+![图片](assets/images/v2-6d6b6eb8fe7e473695ba24eb501dcd4b-7e35cdf2b5.webp)
 
 **图 5-13　塔盘板与支持圈的连接**
 
@@ -266,13 +266,13 @@
 
 用卡子连接塔盘板时，紧固件加工量大，装拆麻烦，且螺栓需要用耐腐蚀材料，而锲形紧固件的结构简单，装拆迅速，不用特殊材料，故成本低。锲形紧固件结构如图 5-14 所示，龙门板不用焊接的结构，有时也可将龙门板直接焊接在塔盘板上。
 
-![图片](https://pic1.zhimg.com/v2-c055397286f2a30d255146eb053e3dd3.webp)
+![图片](assets/images/v2-c055397286f2a30d255146eb053e3dd3-acce519da8.webp)
 
 **图 5-14　楔形紧固件**
 
 塔盘板的连接有时也有采用 T 形螺栓的，如图 5-15 所示。这种连接结构简单，不用垫板，尺寸紧凑，重量轻，装拆方便。T 形螺栓常用 1Cr13 材料制造，宜于定点成批生产。
 
-![图片](https://pic3.zhimg.com/v2-7f1f0a6853c30bdd84346c039a3bdbd7.webp)
+![图片](assets/images/v2-7f1f0a6853c30bdd84346c039a3bdbd7-97589b7aa9.webp)
 
 **图 5-15　T 形螺栓**
 
@@ -284,7 +284,7 @@
 
 **表 5-7　小直径塔板（整块式）**
 
-![图片](https://pic3.zhimg.com/v2-c0b347d325b13479168711d8fa94f721.webp)
+![图片](assets/images/v2-c0b347d325b13479168711d8fa94f721-fc1a5d0d3c.webp)
 
 注：1.当塔径小于 500mm 时，板间距为 200mm、250mm、300mm、350mm；
 
@@ -294,13 +294,13 @@
 
 **表 5-8　单流型塔板（分块式）**
 
-![图片](https://pic2.zhimg.com/v2-d99be3757290ee425881c0fd5fb6f8f8.webp)
+![图片](assets/images/v2-d99be3757290ee425881c0fd5fb6f8f8-640e7b3ab8.webp)
 
-![图片](https://pic4.zhimg.com/v2-e4884b9b91ddf18c120c0ddc569d48db.webp)
+![图片](assets/images/v2-e4884b9b91ddf18c120c0ddc569d48db-c65847f82b.webp)
 
 **表 5-9　双流型塔板（分块式）**
 
-![图片](https://pic2.zhimg.com/v2-c92a37109dbbadb593bafe5684b676f5.webp)
+![图片](assets/images/v2-c92a37109dbbadb593bafe5684b676f5-413d09cda6.webp)
 
 （4）塔板上的浮阀
 
@@ -310,13 +310,13 @@ F1 型浮阀分轻阀（代表符号 Q）和重阀（代表符号 Z）两种。�
 
 图 5-16 和表 5-10 分别给出了 F1 型浮阀的结构与结构参数。
 
-![图片](https://pic2.zhimg.com/v2-11c87095ca0281a87d3ba1c5aa19adf9.webp)
+![图片](assets/images/v2-11c87095ca0281a87d3ba1c5aa19adf9-55a15c1156.webp)
 
 **图 5-16　F1 型浮阀的结构**
 
 **表 5-10　F1 型浮阀基本参数明细表**
 
-![图片](https://pic4.zhimg.com/v2-2cc42d498406d8bc34bd67c744462f2c.webp)
+![图片](assets/images/v2-2cc42d498406d8bc34bd67c744462f2c-ab6c4b868a.webp)
 
 5.2.3.2　溢流堰
 
@@ -334,15 +334,15 @@ F1 型浮阀分轻阀（代表符号 Q）和重阀（代表符号 Z）两种。�
 
 分两种情况。
 
-① 入口堰高　入口堰的高度![图片](https://pic1.zhimg.com/v2-dc40a3a65ef860742e88203a2b55dce2.webp)按以下两种情况确定，当*h*<sub>w</sub>大于降液管底边至受液盘板间距*h*<sub>0</sub>时，可取![图片](https://pic4.zhimg.com/v2-3171bf00ca24eda5775167e7672c74fd.webp)≤*h*<sub>0</sub>；当*h*<sub>w</sub><*h*<sub>0</sub>时，![图片](https://pic3.zhimg.com/v2-7ddbde70ca162fb4f9f52042a59db2ef.webp)>*h*<sub>0</sub>，以保证液封，进口堰与降液管的水平距离*h*<sub>1</sub>应大于*h*<sub>0</sub>。溢流堰的结构和尺寸见图 5-17。
+① 入口堰高　入口堰的高度![图片](assets/images/v2-dc40a3a65ef860742e88203a2b55dce2-486bfdb2b0.webp)按以下两种情况确定，当*h*<sub>w</sub>大于降液管底边至受液盘板间距*h*<sub>0</sub>时，可取![图片](assets/images/v2-3171bf00ca24eda5775167e7672c74fd-0a23681338.webp)≤*h*<sub>0</sub>；当*h*<sub>w</sub><*h*<sub>0</sub>时，![图片](assets/images/v2-7ddbde70ca162fb4f9f52042a59db2ef-135eeb7636.webp)>*h*<sub>0</sub>，以保证液封，进口堰与降液管的水平距离*h*<sub>1</sub>应大于*h*<sub>0</sub>。溢流堰的结构和尺寸见图 5-17。
 
-![图片](https://pic1.zhimg.com/v2-4eed2de650ad473cd20420bddf76d9da.webp)
+![图片](assets/images/v2-4eed2de650ad473cd20420bddf76d9da-32274652d9.webp)
 
 **图 5-17　入口堰高与堰距**
 
-*h*<sub>w</sub>>*h*<sub>0</sub>时，则![图片](https://pic3.zhimg.com/v2-a6a567890afb26c34d3dab6395548695.webp)≤*h*<sub>0</sub>；
+*h*<sub>w</sub>>*h*<sub>0</sub>时，则![图片](assets/images/v2-a6a567890afb26c34d3dab6395548695-c1b178907e.webp)≤*h*<sub>0</sub>；
 
-*h*<sub>w</sub><*h*<sub>0</sub>时，则![图片](https://pic3.zhimg.com/v2-879830fdfaccea8fda62b454c0e108bc.webp)>*h*<sub>0</sub>，*h*<sub>1</sub>>*h*<sub>0</sub>
+*h*<sub>w</sub><*h*<sub>0</sub>时，则![图片](assets/images/v2-879830fdfaccea8fda62b454c0e108bc-9e9d6be2db.webp)>*h*<sub>0</sub>，*h*<sub>1</sub>>*h*<sub>0</sub>
 
 ② 出口堰高　出口堰的高度*h*<sub>w</sub>由物料的性能、液体流量及塔型决定，常用的堰高为*h*<sub>w</sub>=50mm，对减压操作，*h*<sub>w</sub>=15～30mm。
 
@@ -356,7 +356,7 @@ F1 型浮阀分轻阀（代表符号 Q）和重阀（代表符号 Z）两种。�
 
 *h*<sub>L</sub>=*h*<sub>w</sub>+*h*<sub>ow</sub>　（5-10）
 
-![图片](https://pic2.zhimg.com/v2-63c2ad1f6c1f6e5128d9d4ae98507b71.webp)
+![图片](assets/images/v2-63c2ad1f6c1f6e5128d9d4ae98507b71-e53a0f8193.webp)
 
 **图 5-18　塔板上的气液流动情况**
 
@@ -366,17 +366,17 @@ F1 型浮阀分轻阀（代表符号 Q）和重阀（代表符号 Z）两种。�
 
 降液管是溢流装置的主要部件之一，可分为圆形降液管和弓形降液管两种。由于圆形降液管的面积较小，通常在液体负荷低或塔径较小时使用，工业上多用弓形结构，见图 5-19。在整块式塔盘中，弓形降液管是用焊接的方法固定在塔盘上的，它由一块平板和弧形板构成。降液管出口的液封由下层塔盘的受液盘来保证。但在最下层塔盘的降液管的末端应另设液封槽，见图 5-20。液封槽的尺寸由工艺条件决定。
 
-![图片](https://pic4.zhimg.com/v2-91e5821040021e9e24a80a34cc4495e3.webp)
+![图片](assets/images/v2-91e5821040021e9e24a80a34cc4495e3-de03398815.webp)
 
 **图 5-19　弓形降液管**
 
-![图片](https://pic2.zhimg.com/v2-040c452ab879c0d3c551024bf7523ed2.webp)
+![图片](assets/images/v2-040c452ab879c0d3c551024bf7523ed2-1c27787d1b.webp)
 
 **图 5-20　弓形降液管的液封槽**
 
 弓形降液管又有如下几种型式（见图 5-21）：
 
-![图片](https://pic3.zhimg.com/v2-15000215c11025aeb7c134b48155651c.webp)
+![图片](assets/images/v2-15000215c11025aeb7c134b48155651c-2f4146c680.webp)
 
 **图 5-21　降液管类型**
 
@@ -388,15 +388,15 @@ F1 型浮阀分轻阀（代表符号 Q）和重阀（代表符号 Z）两种。�
 
 用于分块式塔盘的降液管结构，分为可拆式和焊接固定式两种。常用的降液管型式有垂直式、倾斜式和阶梯式，见图 5-22。当物料洁净且不易聚合时，降液板可采用固定式型式，见图 5-23，当物料有腐蚀性时，可采用可拆式型式，见图 5-24。
 
-![图片](https://pic3.zhimg.com/v2-c5bc5eec9debdc39eb7d12486bc63f2e.webp)
+![图片](assets/images/v2-c5bc5eec9debdc39eb7d12486bc63f2e-30cd758dfe.webp)
 
 **图 5-22　降液管型式**
 
-![图片](https://pic2.zhimg.com/v2-fedae9e125d66ca1955ca131e86e289d.webp)
+![图片](assets/images/v2-fedae9e125d66ca1955ca131e86e289d-d008ce498d.webp)
 
 **图 5-23　固定式降液板**
 
-![图片](https://pic4.zhimg.com/v2-7c6beb42f7062c9965c65a3e3b8fe281.webp)
+![图片](assets/images/v2-7c6beb42f7062c9965c65a3e3b8fe281-fad3f6ca1c.webp)
 
 **图 5-24　可拆式降液板**
 
@@ -412,7 +412,7 @@ F1 型浮阀分轻阀（代表符号 Q）和重阀（代表符号 Z）两种。�
 
 溢流方式与降液管的布置有关。常用的降液管布置方式有 U 形流、单溢流、双溢流及阶梯式双溢流等，如图 5-25 所示。
 
-![图片](https://pic1.zhimg.com/v2-04939584e9d4a9a4beb43cec344ad0a8.webp)
+![图片](assets/images/v2-04939584e9d4a9a4beb43cec344ad0a8-99202038b0.webp)
 
 **图 5-25　塔板溢流类型**
 
@@ -428,13 +428,13 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 **表 5-11　溢流类型与液体流量及塔径的关系**
 
-![图片](https://pic4.zhimg.com/v2-03ebd7b783db9a7b71ce1bd069fa852a.webp)
+![图片](assets/images/v2-03ebd7b783db9a7b71ce1bd069fa852a-ca30ef2f0f.webp)
 
 5.2.3.4　受液盘
 
 受液盘有平型和凹型两种型式。受液盘的结构对降液管的液封和液体流入塔盘的均匀性有一定的影响。平型受液盘适用于物料容易聚合的场合，因为可以避免在塔盘上形成死角。平型受液盘的结构可以分为可拆式和焊接固定式，图 5-26 所示为可拆式平型受液盘。
 
-![图片](https://pic4.zhimg.com/v2-a09ebfaddc1ba8718c9a4c9276baa0e5.webp)
+![图片](assets/images/v2-a09ebfaddc1ba8718c9a4c9276baa0e5-fa9f656650.webp)
 
 **图 5-26　可拆式平型受液盘**
 
@@ -442,7 +442,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 当液体通过降液管与受液盘的压力降大于 25mm 水柱或使用倾斜式降液管时，应采用凹型受液盘，如图 5-27 所示，因为凹型受液盘对液体流动有缓冲作用，可降低塔盘入口处的液封高度，使液流平稳，有利于塔盘入口区更好地鼓泡。凹型受液盘深度一般大于 50mm，但不超过塔盘间距的 1/3，否则应加大塔盘间距。
 
-![图片](https://pic3.zhimg.com/v2-489854718c7164aa7d623a60ec854cb7.webp)
+![图片](assets/images/v2-489854718c7164aa7d623a60ec854cb7-d5f04fc81c.webp)
 
 **图 5-27　凹型受液盘结构**
 
@@ -450,13 +450,13 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 在塔或塔段的最底层塔盘降液管末端应设置液封盘，以保证降液管出口处的液封。用于弓形降液管的液封盘如图 5-28 所示，用于圆形降液管的受液盘如图 5-29 所示，板式塔停止操作时，为使受液盘能排净存液，受液盘底一般应开设直径为*ф*10mm 的泪孔。
 
-![图片](https://pic4.zhimg.com/v2-d22f0700314f4dd0039f7df3a6c6e586.webp)
+![图片](assets/images/v2-d22f0700314f4dd0039f7df3a6c6e586-b3d9eb33e0.webp)
 
 **图 5-28　弓形降液管液封盘结构**
 
 1—支撑圈；2—液封盘；3—泪孔；4—降液板
 
-![图片](https://pic4.zhimg.com/v2-f173a80af3025ab893ca0cee4f409d0e.webp)
+![图片](assets/images/v2-f173a80af3025ab893ca0cee4f409d0e-0f5a42b0e0.webp)
 
 **图 5-29　圆形降液管液封盘结构**
 
@@ -478,11 +478,11 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 为使板上液流均匀，堰上清液层高度（又称堰上溢流高度）*h*<sub>ow</sub>必须大于 6mm，若*h*<sub>ow</sub>小于 6mm，应缩短堰长或改用齿形堰；但*h*<sub>ow</sub>也不宜过大，若大于 60mm，应增加堰长或改用双流型溢流方式。
 
-![图片](https://pic2.zhimg.com/v2-33552400e32089a07c806879229018b4.webp) 　　 （5-11）
+![图片](assets/images/v2-33552400e32089a07c806879229018b4-0f7069ad5d.webp) 　　 （5-11）
 
 式中，*h*<sub>ow</sub>为堰上清液层高度，mm；*L*<sub>h</sub>为液相流量，m<sup>3</sup>/h；*L*<sub>w</sub>为堰长，m；*E*为液流收缩系数，由图 5-30 查出；在一般情况下取*E*=1，对计算结果影响不大。
 
-![图片](https://pic3.zhimg.com/v2-9c5ef00e3c3dcb2058b49b83b814c531.webp)
+![图片](assets/images/v2-9c5ef00e3c3dcb2058b49b83b814c531-b3605fab4b.webp)
 
 **图 5-30　液流收缩系数*E*
 
@@ -494,17 +494,17 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 若溢流液层超过齿顶时（见图 5-31），有
 
-![图片](https://pic1.zhimg.com/v2-99d26d96c0da8a28c02884bbacde3997.webp)
+![图片](assets/images/v2-99d26d96c0da8a28c02884bbacde3997-e8f5109e25.webp)
 
 **图 5-31　齿形堰**
 
-![图片](https://pic1.zhimg.com/v2-93bc16771fd63552fb8add33dea6e07f.webp) 　　 （5-12）
+![图片](assets/images/v2-93bc16771fd63552fb8add33dea6e07f-dbf70caa44.webp) 　　 （5-12）
 
-式中 　　 ![图片](https://pic4.zhimg.com/v2-66812193b2432a2b0ff5486b4b24241e.webp) 　　 （5-13）
+式中 　　 ![图片](assets/images/v2-66812193b2432a2b0ff5486b4b24241e-a464a323a7.webp) 　　 （5-13）
 
 也可由图 5-32 求取。
 
-![图片](https://pic2.zhimg.com/v2-e30b4f26220b97cb0836cd9b5352c684.webp)
+![图片](assets/images/v2-e30b4f26220b97cb0836cd9b5352c684-5c2603fe0e.webp)
 
 **图 5-32　溢流层超过齿顶时的*h*<sub>ow</sub>值**
 
@@ -522,17 +522,17 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 ① 筛板塔的干板压降　*h*<sub>c</sub>按式（5-15）计算
 
-![图片](https://pic1.zhimg.com/v2-a2c28f54b725927e3af4b0311d4cd1a6.webp) 　　 （5-15）
+![图片](assets/images/v2-a2c28f54b725927e3af4b0311d4cd1a6-440adf9a56.webp) 　　 （5-15）
 
 式中，*h*<sub>c</sub>为干板压降，m 液柱；*ρ*<sub>V</sub>为气相密度，kg/m<sup>3</sup>；*ρ*<sub>L</sub>为液相密度，kg/m<sup>3</sup>；*u*<sub>o</sub>为孔速（=*V*<sub>s</sub>/*A*<sub>o</sub>），m/s；*C*<sub>o</sub>为孔流系数。
 
 孔流系数*C*<sub>o</sub>可由很多方法求取，这里给出图 5-33 和图 5-34，都可用来求取*C*<sub>o</sub>。
 
-![图片](https://pic3.zhimg.com/v2-a33594f14a4eb68f0411461086a6c475.webp)
+![图片](assets/images/v2-a33594f14a4eb68f0411461086a6c475-63a960eb2a.webp)
 
 **图 5-33　干板孔流系数**
 
-![图片](https://pic2.zhimg.com/v2-5e69cc4a669eec95d26312513f11cabf.webp)
+![图片](assets/images/v2-5e69cc4a669eec95d26312513f11cabf-76dc27067c.webp)
 
 **图 5-34　干筛孔的流量系数**
 
@@ -540,13 +540,13 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 ② 浮阀塔的干板压降*h*<sub>c</sub>　对 F1 型重阀（质量 34g，阀孔直径 39mm）可按式（5-16）和式（5-17）计算。
 
-阀片全开前 　　 ![图片](https://pic2.zhimg.com/v2-a851050494b40270b06ec229d7fe4781.webp) 　　 （5-16）
+阀片全开前 　　 ![图片](assets/images/v2-a851050494b40270b06ec229d7fe4781-25ded94736.webp) 　　 （5-16）
 
-阀片全开后 　　 ![图片](https://pic2.zhimg.com/v2-63a3eaee1d5dca2c869ac8ee3014871a.webp) 　　 （5-17）
+阀片全开后 　　 ![图片](assets/images/v2-63a3eaee1d5dca2c869ac8ee3014871a-d114e8a49b.webp) 　　 （5-17）
 
 式中，*h*<sub>c</sub>为干板压降，m 液柱；*u*<sub>o</sub>为阀孔速度（=*V*<sub>s</sub>/*A*<sub>o</sub>），m/s；*ρ*<sub>L</sub>为液相密度，kg/m<sup>3</sup>；*ρ*<sub>V</sub>为气相密度，kg/m<sup>3</sup>。
 
-在临界点时，联立式（5-16）和式（5-17）求解，可得临界孔速![图片](https://pic1.zhimg.com/v2-d55516e618e2110bde3757ce4a411d56.webp)，借此可判断浮阀的开启状态。
+在临界点时，联立式（5-16）和式（5-17）求解，可得临界孔速![图片](assets/images/v2-d55516e618e2110bde3757ce4a411d56-a6a72afd6d.webp)，借此可判断浮阀的开启状态。
 
 （2）有效液层阻力*h*<sub>e</sub>
 
@@ -556,11 +556,11 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 式中，*β*为充气系数，由图 5-35 查取。
 
-![图片](https://pic1.zhimg.com/v2-e21e48f63cf1a026ea7eb17eed8697ed.webp)
+![图片](assets/images/v2-e21e48f63cf1a026ea7eb17eed8697ed-7737d26e0a.webp)
 
 **图 5-35　充气系数*β*和动能因子*F*<sub>a</sub>间的关系**
 
-图 5-35 中横坐标为![图片](https://pic2.zhimg.com/v2-7542521e0d0dd595b4b8dc95fc972508.webp)，*F*<sub>a</sub>为动能因子，*u*<sub>a</sub>是以有效传质面积*A*<sub>a</sub>计算的气相速度，亦即*u*<sub>a</sub>=*V*<sub>s</sub>/*A*<sub>a</sub>。对单溢流型垂直弓形降液管，*A*<sub>a</sub>=*A*<sub>T</sub>-2*A*<sub>f</sub>。
+图 5-35 中横坐标为![图片](assets/images/v2-7542521e0d0dd595b4b8dc95fc972508-9d7f82efec.webp)，*F*<sub>a</sub>为动能因子，*u*<sub>a</sub>是以有效传质面积*A*<sub>a</sub>计算的气相速度，亦即*u*<sub>a</sub>=*V*<sub>s</sub>/*A*<sub>a</sub>。对单溢流型垂直弓形降液管，*A*<sub>a</sub>=*A*<sub>T</sub>-2*A*<sub>f</sub>。
 
 ② 对于浮阀塔　多数情况下，可取*β*=0.5，即
 
@@ -580,11 +580,11 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 液相通过降液管的阻力损失，无入口堰（即内堰）时
 
-![图片](https://pic3.zhimg.com/v2-05d6c1ba5464ace1b530de2b6e16948c.webp) 　　 （5-21）
+![图片](assets/images/v2-05d6c1ba5464ace1b530de2b6e16948c-7a57aa3f33.webp) 　　 （5-21）
 
 当设置入口堰时，则液体通过降液管的阻力大约增加 30％，即
 
-![图片](https://pic4.zhimg.com/v2-57c0eadc85d1adb15cbb400b94510e29.webp) 　　 （5-22）
+![图片](assets/images/v2-57c0eadc85d1adb15cbb400b94510e29-3597e5b16b.webp) 　　 （5-22）
 
 式中，*L*<sub>s</sub>为液相流量，m<sup>3</sup>/s；*L*<sub>w</sub>为堰长，m；*h*<sub>o</sub>为降液管端部与塔板的间隙高度（简称底隙高度），m。
 
@@ -592,23 +592,23 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 也可按下式计算
 
-![图片](https://pic3.zhimg.com/v2-d79a2b5cf099039fa6aa6b9e73909672.webp) 　　 （5-23）
+![图片](assets/images/v2-d79a2b5cf099039fa6aa6b9e73909672-7576986470.webp) 　　 （5-23）
 
-式中，*L*<sub>s</sub>为液相流量，m<sup>3</sup>/s；*L*<sub>w</sub>为堰长，m；![图片](https://pic4.zhimg.com/v2-21cb2acf144bb91100f3bc5b3edb54e9.webp)为液体通过底隙时的流速，m/s。
+式中，*L*<sub>s</sub>为液相流量，m<sup>3</sup>/s；*L*<sub>w</sub>为堰长，m；![图片](assets/images/v2-21cb2acf144bb91100f3bc5b3edb54e9-b9be162ad5.webp)为液体通过底隙时的流速，m/s。
 
-根据经验，一般取![图片](https://pic1.zhimg.com/v2-dddcdd96f06cd0345e740c529239ba6e.webp)=0.07～0.25m/s。降液管底隙高度一般不宜小于 20～25mm，否则易堵塞，或因安装偏差而使液流不畅，造成液泛。
+根据经验，一般取![图片](assets/images/v2-dddcdd96f06cd0345e740c529239ba6e-6ea92657f2.webp)=0.07～0.25m/s。降液管底隙高度一般不宜小于 20～25mm，否则易堵塞，或因安装偏差而使液流不畅，造成液泛。
 
 5.2.4.4　液体在降液管内的停留时间
 
 为使气体能从液体中充分分离出来，液体在降液管内应有足够的停留时间。
 
-![图片](https://pic3.zhimg.com/v2-dbbabcc3c34d39a006872811e890ef3e.webp) 　　 （5-24）
+![图片](assets/images/v2-dbbabcc3c34d39a006872811e890ef3e-ec1fd4f0ac.webp) 　　 （5-24）
 
 式中，*τ*『为液体在降液管内实际停留时间，s；*A*<sub>f</sub>为降液管面积，m<sup>2</sup>；*H*<sub>d</sub>为降液管内的清液层高度，m；*L*<sub>s</sub>为液相流量，m<sup>3</sup>/s。
 
 要求*τ*『不小于 3s。目前国内习惯上用*τ*来表示。
 
-![图片](https://pic1.zhimg.com/v2-c8833f818bf4e241836fd8143d370d4f.webp) 　　 （5-25）
+![图片](assets/images/v2-c8833f818bf4e241836fd8143d370d4f-ee290aec2a.webp) 　　 （5-25）
 
 式中，*τ*为液体在降液管内的最大停留时间，s；*H*<sub>T</sub>为板间距，m。要求*τ*大于 3～5s；对于易起泡物系，*τ*应大于 7s。
 
@@ -624,7 +624,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 显然三者之间有如下关系式
 
-![图片](https://pic2.zhimg.com/v2-f4e5eef22f90f6821e80103b4881652e.webp) 　　 （5-26）
+![图片](assets/images/v2-f4e5eef22f90f6821e80103b4881652e-2f893eb58d.webp) 　　 （5-26）
 
 过量雾沫夹带将导致塔板效率下降。综合考虑生产能力和板效率的关系，应控制使雾沫夹带量*e*<sub>V</sub>小于 0.1kg 液/kg 汽。
 
@@ -632,13 +632,13 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 （1）筛板塔*e*<sub>V</sub>的计算
 
-![图片](https://pic1.zhimg.com/v2-e50f579650400f2cfd76dd20cd28156a.webp) 　　 （5-27）
+![图片](assets/images/v2-e50f579650400f2cfd76dd20cd28156a-2532e4ff65.webp) 　　 （5-27）
 
-式中，*e*<sub>V</sub>为雾沫夹带量，kg 液/kg 汽；*σ*为液相表面张力，mN/m；*u*<sub>n</sub>为气体实际通过塔截面的速度，![图片](https://pic4.zhimg.com/v2-e9f7bac7db4ccc84feab6f8e31782dba.webp)，m/s；*V*<sub>s</sub>为汽相流量，m<sup>3</sup>/s；*A*<sub>T</sub>为塔横截面积，m<sup>2</sup>；*A*<sub>f</sub>为降液管面积，m<sup>2</sup>；*H*<sub>T</sub>为板间距，m；*H*<sub>f</sub>为板上泡沫层高度，可取*H*<sub>f</sub>=2.5*h*<sub>L</sub>；*h*<sub>L</sub>（=*h*<sub>w</sub>+*h*<sub>ow</sub>），为板上液层高度，m。
+式中，*e*<sub>V</sub>为雾沫夹带量，kg 液/kg 汽；*σ*为液相表面张力，mN/m；*u*<sub>n</sub>为气体实际通过塔截面的速度，![图片](assets/images/v2-e9f7bac7db4ccc84feab6f8e31782dba-645ae36f2b.webp)，m/s；*V*<sub>s</sub>为汽相流量，m<sup>3</sup>/s；*A*<sub>T</sub>为塔横截面积，m<sup>2</sup>；*A*<sub>f</sub>为降液管面积，m<sup>2</sup>；*H*<sub>T</sub>为板间距，m；*H*<sub>f</sub>为板上泡沫层高度，可取*H*<sub>f</sub>=2.5*h*<sub>L</sub>；*h*<sub>L</sub>（=*h*<sub>w</sub>+*h*<sub>ow</sub>），为板上液层高度，m。
 
-式（5-27）适用于![图片](https://pic1.zhimg.com/v2-27d865c5563becea09762d226a3e75dd.webp)小于 12 的情况。该式也可改由图 5-36 来求解。
+式（5-27）适用于![图片](assets/images/v2-27d865c5563becea09762d226a3e75dd-7903e035eb.webp)小于 12 的情况。该式也可改由图 5-36 来求解。
 
-![图片](https://pic4.zhimg.com/v2-75342e5e0bb9bc8719825517ce92ea18.webp)
+![图片](assets/images/v2-75342e5e0bb9bc8719825517ce92ea18-f21ea49c22.webp)
 
 **图 5-36　雾沫夹带量**
 
@@ -648,17 +648,17 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 泛点百分率*F*可按下面经验公式计算
 
-![图片](https://pic3.zhimg.com/v2-992605544e4e160917687e15b5632bde.webp) 　　 （5-28）
+![图片](assets/images/v2-992605544e4e160917687e15b5632bde-30318e8582.webp) 　　 （5-28）
 
 式中，*F*为泛点百分率；*V*<sub>s</sub>为气相流量，m<sup>3</sup>/s；*ρ*<sub>V</sub>为气相密度，kg/m<sup>3</sup>；*ρ*<sub>L</sub>为液相密度，kg/m<sup>3</sup>；*L*<sub>s</sub>为液相流量，m<sup>3</sup>/s；*Z*为板上液流长度，对单流型塔板*Z*=*D*-2*W*<sub>d</sub>，m；*A*<sub>a</sub>为对单流型塔板，*A*<sub>a</sub>=*A*<sub>T</sub>-2*A*<sub>f</sub>，m<sup>2</sup>；*C*<sub>F</sub>为泛点负荷系数，由图 5-37 查取；*K*为系统因数，由表 5-12 查取。
 
-![图片](https://pic1.zhimg.com/v2-3761ef1a895e2e1e779fdb5e0929a0f7.webp)
+![图片](assets/images/v2-3761ef1a895e2e1e779fdb5e0929a0f7-85ba66c46f.webp)
 
 **图 5-37　泛点负荷系数**
 
 **表 5-12　系统因数*K***
 
-![图片](https://pic2.zhimg.com/v2-241a03d798616765a7ecb6428022eaa9.webp)
+![图片](assets/images/v2-241a03d798616765a7ecb6428022eaa9-6d3b195f99.webp)
 
 5.2.4.6　漏液点
 
@@ -668,17 +668,17 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 为使所设计的筛板操作稳定，具有足够的操作弹性，要求设计孔速*u*<sub>o</sub>与漏液点孔速*u*<sub>ow</sub>之比不小于 1.5～2.0，即
 
-![图片](https://pic1.zhimg.com/v2-572494ba7427ce0f978c3d9e5e1c7fe2.webp) 　　 （5-29）
+![图片](assets/images/v2-572494ba7427ce0f978c3d9e5e1c7fe2-7c4ba96600.webp) 　　 （5-29）
 
 式中，*K*称为筛板的稳定系数。
 
 筛板上持液量越大，漏液点孔速*u*<sub>ow</sub>也越大，相应的干板压降*h*<sub>c</sub>也越大。Davies 和 Gordon 利用漏液点干板压降和板上持液量进行关联，得图 5-38 的曲线。图中*H*<sub>c</sub>为漏液点板上的持液量，亦即图 5-38 中漏液点的当量清液层高度。该曲线可由式（5-30）关联。
 
-![图片](https://pic1.zhimg.com/v2-4ee1c1a7b5d4eba34b0a01808b489661.webp) 　　 （5-30）
+![图片](assets/images/v2-4ee1c1a7b5d4eba34b0a01808b489661-870ee6a873.webp) 　　 （5-30）
 
-![图片](https://pic4.zhimg.com/v2-c8171c9af05dbb642839de7a88ada9f2.webp) 　　 （5-31）
+![图片](assets/images/v2-c8171c9af05dbb642839de7a88ada9f2-35e4e34bce.webp) 　　 （5-31）
 
-![图片](https://pic1.zhimg.com/v2-08aa9b381543d925aa9dd2775487f93e.webp)
+![图片](assets/images/v2-08aa9b381543d925aa9dd2775487f93e-44616af733.webp)
 
 **图 5-38　筛板漏液点关联图**
 
@@ -686,21 +686,21 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 式中，*h*<sub>w</sub>为堰高，m；*u*<sub>ow</sub>为筛孔总面积计算的漏液点孔速，m/s；*A*<sub>o</sub>为筛孔面积总和，m<sup>2</sup>；*A*<sub>T</sub>为塔横截面积，m<sup>2</sup>；*A*<sub>f</sub>为降液管面积，m<sup>2</sup>；*ρ*<sub>V</sub>为气相密度，kg/m<sup>3</sup>；*L*<sub>s</sub>为液相体积流量，m<sup>3</sup>/s；*L*<sub>w</sub>为液流平均宽度，m；*F*<sub>a</sub>为气相动能因子。
 
-漏液点干板压降 　　 ![图片](https://pic4.zhimg.com/v2-d7ef8be41dfcf6e37329551d26b09e76.webp) 　　 （5-32）
+漏液点干板压降 　　 ![图片](assets/images/v2-d7ef8be41dfcf6e37329551d26b09e76-463085f868.webp) 　　 （5-32）
 
 此式与干板压降计算式相同，只是以漏液点孔速来计算而已。
 
 图 5-38 中漏液点干板压降*h*<sub>c</sub>是以 mH<sub>2</sub>O 来表示的，将其换算成液柱
 
-![图片](https://pic2.zhimg.com/v2-7b17c251655863704db679e8b0288eff.webp) 　　 （5-33）
+![图片](assets/images/v2-7b17c251655863704db679e8b0288eff-39abe66481.webp) 　　 （5-33）
 
 因方程无法直接求解，一般需先假设漏液点孔速*u*<sub>ow</sub>进行试差计算。
 
 由于对漏液点的判断难以取得一致的意见，因此对漏液条件关联的结果分歧较大，得到的经验公式也不一致。虽然式（5-30）～ 式（5-33）可试差计算出*u*<sub>om</sub>，但为了避免试差带来的麻烦，下面给出一个颇为简单的计算漏液点气速的经验公式。
 
-![图片](https://pic4.zhimg.com/v2-47663047b2b5b999a0143a372c993587.webp) 　　 （5-34）
+![图片](assets/images/v2-47663047b2b5b999a0143a372c993587-2fcb3f2ec2.webp) 　　 （5-34）
 
-![图片](https://pic4.zhimg.com/v2-9f213f42d1fda967efc46765a11a1889.webp) 　　 （5-35）
+![图片](assets/images/v2-9f213f42d1fda967efc46765a11a1889-1b613efcce.webp) 　　 （5-35）
 
 式中，*C*<sub>o</sub>为孔流系数，量纲为 1；*σ*为液体的表面张力，mN/m；*ρ*<sub>V</sub>、*ρ*<sub>L</sub>为气、液相密度，kg/m<sup>3</sup>；*d*<sub>o</sub>为筛孔直径，m；*h*<sub>L</sub>（=*h*<sub>w</sub>+*h*<sub>ow</sub>）为板上清液层高度，m；*h*<sub>σ</sub>为克服筛孔处表面张力所产生的压降，m 清液柱。
 
@@ -714,7 +714,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 负荷性能图由下列曲线组成（见图 5-39）：① 气相下限线（又称漏液线）；② 过量雾沫夹带线；③ 液相下限线；④ 液相上限线；⑤ 液泛线。
 
-![图片](https://pic4.zhimg.com/v2-ebad009ba51bfbb956a95e943f4547d9.webp)
+![图片](assets/images/v2-ebad009ba51bfbb956a95e943f4547d9-afe9a151ec.webp)
 
 **图 5-39　负荷性能图**
 
@@ -728,7 +728,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 降液管内液体停留时间应大于 3～5s。液体流量增大，停留时间就减少。若*τ*=3～5s，此液体流量为最大允许值*L*<sub>max</sub>。因此，液体流量的上限可由下式计算
 
-![图片](https://pic1.zhimg.com/v2-7358a77c7668c8c0752502ef053f8200.webp) 　　 （5-36）
+![图片](assets/images/v2-7358a77c7668c8c0752502ef053f8200-d2a4165645.webp) 　　 （5-36）
 
 式中，*L*<sub>max</sub>为液体流量上限，m<sup>3</sup>/s；*H*<sub>T</sub>为板间距，m；*A*<sub>f</sub>为降液管截面积，m<sup>2</sup>。过*L*<sub>max</sub>点作垂直线，即为液相上限线 ④。
 
@@ -736,7 +736,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 ① 筛板塔　气相负荷过小，液体泄漏严重，因此气速必须大于漏液点孔速。在漏液点校核计算时已算得液相负荷为*L*时的漏液点孔速*u*<sub>ow</sub>，此时的气相负荷*V*<sub>min</sub>=*A*<sub>o</sub>*u*<sub>ow</sub>。
 
-另设液相负荷*L*『（为作图方便一般取*L*『接近*L*<sub>max</sub>），重复计算此时的漏液点孔速![图片](https://pic3.zhimg.com/v2-609d8f27d37d329d27edf4206d9ae23a.webp)以及此时的气相负荷![图片](https://pic1.zhimg.com/v2-f598f5a0e937f26819d1a161d2703ff2.webp)。由以上两点连直线，即为气相下限线 ①。
+另设液相负荷*L*『（为作图方便一般取*L*『接近*L*<sub>max</sub>），重复计算此时的漏液点孔速![图片](assets/images/v2-609d8f27d37d329d27edf4206d9ae23a-2fe7f00023.webp)以及此时的气相负荷![图片](assets/images/v2-f598f5a0e937f26819d1a161d2703ff2-1899274f0d.webp)。由以上两点连直线，即为气相下限线 ①。
 
 ② 浮阀塔　对于 F1 型重阀，气相负荷下限一般取阀孔动能因子*F*<sub>o</sub>=5～6，由此计算出*V*<sub>min</sub>，过*V*<sub>min</sub>作水平线，即为浮阀塔的气相下限线 ①。
 
@@ -748,7 +748,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 （5）过量雾沫夹带线
 
-雾沫夹带量过大，塔板效率严重下降，一般控制*e*<sub>V</sub>使其不大于 0.1kg 液/kg 汽。因此以*e*<sub>V</sub>=0.1kg 液/kg 汽为界限，用雾沫夹带量的计算公式，作出*L*和*V*的曲线即为过量雾沫夹带线。一般为计算方便，当作直线处理，由两点连成一直线即可，由雾沫夹带计算公式，令*e*<sub>V</sub>=0.1，液体量为*L*，计算得气量为*V*<sub>max</sub>，由*L*和*V*<sub>max</sub>定出一点。再设*L*『（一般也接近*L*<sub>max</sub>的值），仍以*e*<sub>V</sub>=0.1 计算得气体量为![图片](https://pic3.zhimg.com/v2-8210d77f73a8fd348548609f1a67f1b7.webp)。由*L*『和![图片](https://pic1.zhimg.com/v2-46029b824716f7aba02a3c2f4054087d.webp)定出另一点，连接两点的直线，即为过量雾沫夹带线 ②。
+雾沫夹带量过大，塔板效率严重下降，一般控制*e*<sub>V</sub>使其不大于 0.1kg 液/kg 汽。因此以*e*<sub>V</sub>=0.1kg 液/kg 汽为界限，用雾沫夹带量的计算公式，作出*L*和*V*的曲线即为过量雾沫夹带线。一般为计算方便，当作直线处理，由两点连成一直线即可，由雾沫夹带计算公式，令*e*<sub>V</sub>=0.1，液体量为*L*，计算得气量为*V*<sub>max</sub>，由*L*和*V*<sub>max</sub>定出一点。再设*L*『（一般也接近*L*<sub>max</sub>的值），仍以*e*<sub>V</sub>=0.1 计算得气体量为![图片](assets/images/v2-8210d77f73a8fd348548609f1a67f1b7-7ba6407f87.webp)。由*L*『和![图片](assets/images/v2-46029b824716f7aba02a3c2f4054087d-bad5084687.webp)定出另一点，连接两点的直线，即为过量雾沫夹带线 ②。
 
 （6）液泛线
 
@@ -768,7 +768,7 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 板式塔各塔段的塔径可按体积流量公式计算，即
 
-![图片](https://pic4.zhimg.com/v2-7af43920846aa0706f0f2cda5f6fc3ec.webp) 　　 （5-38）
+![图片](assets/images/v2-7af43920846aa0706f0f2cda5f6fc3ec-8becd8342e.webp) 　　 （5-38）
 
 式中，*D*为塔径，m；*V*<sub>s</sub>为在操作状态下的气相体积流量，m<sup>3</sup>/s；*u*为操作状态下的空塔气速，m/s。
 
@@ -788,23 +788,23 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 可根据悬浮液滴沉降原理导出，其计算式为
 
-![图片](https://pic3.zhimg.com/v2-6d6385d2a33203bdbb41ef85b64a8dff.webp) 　　 （5-40）
+![图片](assets/images/v2-6d6385d2a33203bdbb41ef85b64a8dff-cb0452c80f.webp) 　　 （5-40）
 
 式中，*C*<sub>20</sub>为汽相负荷因子，m/s；*σ*为液相表面张力，mN/m；*ρ*<sub>V</sub>、*ρ*<sub>L</sub>为汽、液相密度，kg/m<sup>3</sup>。
 
 上式中汽相负荷因子*C*<sub>20</sub>可由史密斯（Smith）关联图（见图 5-40）或费尔（Fair）关联图查取。
 
-![图片](https://pic1.zhimg.com/v2-30a4d87a6e4f3ecaf95ba697fc09188a.webp)
+![图片](assets/images/v2-30a4d87a6e4f3ecaf95ba697fc09188a-325dbccd47.webp)
 
 **图 5-40　史密斯关联图**
 
-图 5-40 中，*V*<sub>h</sub>、*L*<sub>h</sub>分别为塔内汽液两相的体积流量，m<sup>3</sup>/h；*ρ*<sub>V</sub>、*ρ*<sub>L</sub>分别为汽液两相的密度，kg/m<sup>3</sup>；*H*<sub>T</sub>为板间距，m；*h*<sub>L</sub>为板上液层高度，m。横坐标![图片](https://pic2.zhimg.com/v2-7a762f3fd49f7884f4ca26cd9adfd4f0.webp)的量纲为 1，称为液气动能参数，它反映液、汽两相负荷与密度对负荷因子的影响，纵坐标*C*<sub>20</sub>为物系表面张力为 20mN/m 时的负荷参数，*H*<sub>T</sub>-*h*<sub>L</sub>参数反映液滴沉降空间高度对负荷因子的影响。
+图 5-40 中，*V*<sub>h</sub>、*L*<sub>h</sub>分别为塔内汽液两相的体积流量，m<sup>3</sup>/h；*ρ*<sub>V</sub>、*ρ*<sub>L</sub>分别为汽液两相的密度，kg/m<sup>3</sup>；*H*<sub>T</sub>为板间距，m；*h*<sub>L</sub>为板上液层高度，m。横坐标![图片](assets/images/v2-7a762f3fd49f7884f4ca26cd9adfd4f0-f67e9be951.webp)的量纲为 1，称为液气动能参数，它反映液、汽两相负荷与密度对负荷因子的影响，纵坐标*C*<sub>20</sub>为物系表面张力为 20mN/m 时的负荷参数，*H*<sub>T</sub>-*h*<sub>L</sub>参数反映液滴沉降空间高度对负荷因子的影响。
 
 在查图之前，首先应选定板间距*H*<sub>T</sub>和板上液层高度*h*<sub>L</sub>，设计中，*H*<sub>T</sub>和*h*<sub>L</sub>由设计者自行选定，塔板间距*H*<sub>T</sub>的选取与塔高、塔径、物系性质、分离效率、操作弹性以及塔的安装、检修等因素有关。设计时通常根据塔径的大小，由表 5-13 列出的塔板间距的经验数值选取。
 
 **表 5-13　塔板间距与塔径的关系**
 
-![图片](https://pic3.zhimg.com/v2-94181d746862fd5ed8ea04786afad48c.webp)
+![图片](assets/images/v2-94181d746862fd5ed8ea04786afad48c-897ec77d81.webp)
 
 板上液层高度*h*<sub>L</sub>，对常压塔一般取 50～80mm，对减压塔一般取 25～30mm。
 
@@ -826,19 +826,19 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 如图 5-41 所示，塔体总高度（不包括裙座）由下式决定
 
-![图片](https://pic1.zhimg.com/v2-4af8dee263d932b401daec0c9af203e3.webp) 　　 （5-41）
+![图片](assets/images/v2-4af8dee263d932b401daec0c9af203e3-ae8ee94cb1.webp) 　　 （5-41）
 
-![图片](https://pic2.zhimg.com/v2-8e713186d8f013b01b3ee86334b7b6bc.webp)
+![图片](assets/images/v2-8e713186d8f013b01b3ee86334b7b6bc-9b4c37fd46.webp)
 
 **图 5-41　塔体总高度**
 
-式中，*H*为塔高（不包括裙座），m；*H*<sub>D</sub>为塔顶空间，m；*H*<sub>T</sub>为塔板间距，m；![图片](https://pic4.zhimg.com/v2-b8e1412dfeabc5c42e9b6e2c103f2ce6.webp)为开有人孔的塔板间距，m；*H*<sub>F</sub>为进料段高度，m；*H*<sub>B</sub>为塔底空间，m；*N*为实际塔板数；*S*为人孔数目（不包括塔顶空间和塔底空间的人孔）。
+式中，*H*为塔高（不包括裙座），m；*H*<sub>D</sub>为塔顶空间，m；*H*<sub>T</sub>为塔板间距，m；![图片](assets/images/v2-b8e1412dfeabc5c42e9b6e2c103f2ce6-0125edcef0.webp)为开有人孔的塔板间距，m；*H*<sub>F</sub>为进料段高度，m；*H*<sub>B</sub>为塔底空间，m；*N*为实际塔板数；*S*为人孔数目（不包括塔顶空间和塔底空间的人孔）。
 
 塔顶空间高度*H*<sub>D</sub>是指从第一层塔板到塔顶封头底边的距离，其作用是供安装塔板、开人孔和安装破沫装置的需要，也使气体中的液滴自由沉降，减少塔顶出口气体中的液沫夹带。通常*H*<sub>D</sub>取 1.0～1.5m，塔径大时可适当增大。
 
 人孔数目*S*根据物料清洁程度和塔板安装方便而定。对于易结垢、结焦的物料，为便于经常清洗，每隔 4～6 块板就要开一个人孔；对于无需经常清洗的清洁物料，每隔 8～10 块板设置一个人孔，若塔板上下都可拆卸，可每隔 15 块板设一个人孔。
 
-凡是人孔处的塔板间距![图片](https://pic4.zhimg.com/v2-29da6f893db4030ecf2351113dd39540.webp)应等于或大于 600mm，人孔直径一般为 450～550mm。
+凡是人孔处的塔板间距![图片](assets/images/v2-29da6f893db4030ecf2351113dd39540-fdaee9fd63.webp)应等于或大于 600mm，人孔直径一般为 450～550mm。
 
 进料段高度*H*<sub>F</sub>取决于进料口的结构型式和物料状态，一般*H*<sub>F</sub>要比*H*<sub>T</sub>大，有时要大一倍。为了防止进料直冲塔板，常考虑在进口处安装防冲设施，如防冲挡板、入口堰、缓冲管等，*H*<sub>F</sub>的大小应能保证这些设施的安装。
 
@@ -876,21 +876,21 @@ U 形流也称回转流。其结构是将弓形降液管用挡板隔成两半，
 
 ③O'connell 法　O'connell 对上面的关联进行了修正，将全塔效率*E*<sub>T</sub>关联成*αμ*<sub>L</sub>的函数见［见图 5-42（a）］。图中曲线用关联式表示即为
 
-![图片](https://pic2.zhimg.com/v2-c6c2847f82e57e682275b01d2cfb831c.webp)
+![图片](assets/images/v2-c6c2847f82e57e682275b01d2cfb831c-c7af67b01f.webp)
 
 **图 5-42　全塔效率关联图**
 
-![图片](https://pic3.zhimg.com/v2-35a08eeb5183d11cb57a895e8e51574e.webp) 　　 （5-44）
+![图片](assets/images/v2-35a08eeb5183d11cb57a895e8e51574e-97d98bab4a.webp) 　　 （5-44）
 
 此二式描述的是同一曲线，式（5-44）中*μ*<sub>L</sub>是根据加料组成计算的液体平均黏度，α*α*为轻、重关键组分的相对挥发度。*μ*<sub>L</sub>和*α*的估算都是以塔顶和塔底的算术平均温度为准。由于考虑了相对挥发度的影响，此关联结果可应用于某些相对挥发度很高的非碳氢化合物系统。实践证明，图 5-42（a）也可用于浮阀塔的效率估算。
 
-另外，O'connell 对吸收过程的全塔效率的数据也作了关联，如图 5-42（b）所示。在横坐标*Hp*/*μ*<sub>L</sub>中，若![图片](https://pic1.zhimg.com/v2-619c525db79aadbb807a9a7ad585c94f.webp)，则*H*为溶质 A 的溶解度系数，kmol/（m<sup>3</sup>·kPa）；若![图片](https://pic3.zhimg.com/v2-8a1612eca37f2b4e3d4685a4039edbb0.webp)，则*H*为溶质 A 的平衡分压系数，kPa·m<sup>3</sup>/kmol；*p*为操作压强，kPa；*μ*<sub>L</sub>为塔顶和塔底平均组成和平均温度下的液体黏度，mPa·s。
+另外，O'connell 对吸收过程的全塔效率的数据也作了关联，如图 5-42（b）所示。在横坐标*Hp*/*μ*<sub>L</sub>中，若![图片](assets/images/v2-619c525db79aadbb807a9a7ad585c94f-85a08ce314.webp)，则*H*为溶质 A 的溶解度系数，kmol/（m<sup>3</sup>·kPa）；若![图片](assets/images/v2-8a1612eca37f2b4e3d4685a4039edbb0-6ce92df114.webp)，则*H*为溶质 A 的平衡分压系数，kPa·m<sup>3</sup>/kmol；*p*为操作压强，kPa；*μ*<sub>L</sub>为塔顶和塔底平均组成和平均温度下的液体黏度，mPa·s。
 
 O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>L</sub>）对板效率的影响，并未包括塔板结构参数和操作条件的影响。
 
 ④ 朱汝瑾公式　朱汝瑾等在 O'connell 方法的基础上，进一步考虑了板上液层高度及液汽比对塔板总效率的影响，提出了下列算式
 
-![图片](https://pic4.zhimg.com/v2-bea49c0ba413f6a7fd4b6d43095165c6.webp) 　　 （5-45）
+![图片](assets/images/v2-bea49c0ba413f6a7fd4b6d43095165c6-7bc95dd680.webp) 　　 （5-45）
 
 式中，*E*<sub>T</sub>为塔板总效率；*L*、*V*为液相及汽相流量，kmoL/h；*α*、*μ*<sub>L</sub>为同 O'connell；*h*<sub>L</sub>为有效液层高度（对筛板塔，*h*<sub>L</sub>=*h*<sub>w</sub>+*h*<sub>ow</sub>），m。
 
@@ -900,11 +900,11 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 设塔釜为一块理论板，则塔内实际板数
 
-![图片](https://pic1.zhimg.com/v2-2aa5e9c57e5fcbbf5d5e5b73191627c3.webp) 　　 （5-46）
+![图片](assets/images/v2-2aa5e9c57e5fcbbf5d5e5b73191627c3-d25c04531c.webp) 　　 （5-46）
 
 式中，*N*为塔内实际板数；*N*<sub>T</sub>为计算（或图解）所得理论板数；*E*<sub>T</sub>为全塔效率。
 
-![图片](https://pic4.zhimg.com/v2-55c71839e76dce7f8392350f48c27f49.webp) 　　 （5-47）
+![图片](assets/images/v2-55c71839e76dce7f8392350f48c27f49-c382a58f6f.webp) 　　 （5-47）
 
 式中，*N*<sub>F</sub>为实际加料板位置；*N*<sub>1</sub>为精馏段理论板数。
 
@@ -926,13 +926,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 如图 5-43 所示为进气管，它结构简单，普遍用于气体分布要求不高的塔中。为了避免液体淹没气体通道，进气管应安装在最高液面上。
 
-![图片](https://pic2.zhimg.com/v2-e2816f2747a7666049641724f6de76cb.webp)
+![图片](assets/images/v2-e2816f2747a7666049641724f6de76cb-7d2ac75660.webp)
 
 **图 5-43　斜口进气管**
 
 当塔径较大时，要求进塔气体分布均匀时，可考虑图 5-44 所示的进气管结构，管上开有三排出气孔。小孔直径和数量根据工艺条件确定。进气管径按对应进气压力下的经济流速确定。
 
-![图片](https://pic4.zhimg.com/v2-67d4c993ad361cc1bde5e830d24418fd.webp)
+![图片](assets/images/v2-67d4c993ad361cc1bde5e830d24418fd-d7164dd2cd.webp)
 
 **图 5-44　具有分布孔的进气管**
 
@@ -940,7 +940,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 一般采用切向进气管结构，以便于对物料进行气液分离，如图 5-45 所示，即为一塔内装有气液分离挡板的切向进气管。当气液混合物由切向进气管进塔后，沿上下导向挡板流动，经过旋流分离过程，液体向下，气体向上，使气相达到均匀分布。
 
-![图片](https://pic2.zhimg.com/v2-a1e1169a41177f184d77c20418498f83.webp)
+![图片](assets/images/v2-a1e1169a41177f184d77c20418498f83-20829274e3.webp)
 
 **图 5-45　切向进气管**
 
@@ -950,23 +950,23 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ① 结构　对于直径大于等于 800mm 的塔，如果物料洁净、不宜聚合且腐蚀性不大时，塔设备的液相进料管结构可以使用图 5-46 所示的焊接结构型式。当塔径较小时，人不能进入塔内时，为了检修方便，液体进料管常采用可拆式结构，见图 5-47。当物料易聚合或不洁净并有一定的腐蚀性时，大直径塔也常采用图 5-47 的结构，此种接管的结构尺寸见表 5-14。
 
-![图片](https://pic3.zhimg.com/v2-24fa026b6fea345d955d8be4231a7ded.webp)
+![图片](assets/images/v2-24fa026b6fea345d955d8be4231a7ded-bd0062c9fc.webp)
 
 **图 5-46　焊接结构型式**
 
-![图片](https://pic2.zhimg.com/v2-93b881c4b88dbc24f1fbd73d573a8909.webp)
+![图片](assets/images/v2-93b881c4b88dbc24f1fbd73d573a8909-01f9f5ca47.webp)
 
 **图 5-47　可拆式结构型式**
 
 **表 5-14　液体进料管结构尺寸**
 
-![图片](https://pic1.zhimg.com/v2-edf24921e637cde4655c758b6ea2aefb.webp)
+![图片](assets/images/v2-edf24921e637cde4655c758b6ea2aefb-da46984dfa.webp)
 
 ② 管径　料液由高位槽流入塔内时，进料管内流速可取 0.4～0.8m/s；当由泵输送时，流速可取 1.5～2.5m/s，重力回流时，液流速度取 0.2～0.5m/s，强制回流（由泵输送）时，液流速度取 1.5～2.5m/s。
 
 为了防止易起泡沫的物料液泛，也可采用进料管伸入塔内与降液管平行运行。这种结构多用于板式塔，其结构如图 5-48 所示。该进料管一般开两排小孔，小孔面积的总和约等于 1.3～1.5 倍的进料管截面积。
 
-![图片](https://pic1.zhimg.com/v2-64926ca8cdbc750fe39e086ae566b3e9.webp)
+![图片](assets/images/v2-64926ca8cdbc750fe39e086ae566b3e9-9e2194574c.webp)
 
 **图 5-48　易起泡沫物系进料管**
 
@@ -974,21 +974,21 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ① 结构　塔器底部出料管一般需要伸出裙座外壁，结构如图 5-49 所示。这种结构中，在引出管内壁或出料管外壁一般应焊三块支承扁钢（当介质温度低于-20℃ 时，宜采用木垫），以便把出料管活嵌在引出管通道里，此处应预留间隙，以考虑热膨胀的需要。
 
-![图片](https://pic4.zhimg.com/v2-44bd7144463c9bba316f1896f31d12c5.webp)
+![图片](assets/images/v2-44bd7144463c9bba316f1896f31d12c5-5f9565bb91.webp)
 
 **图 5-49　出料管结构**
 
 填料塔底的液体出口管，要考虑防止破碎填料的堵塞并便于清理，常采用图 5-50 结构。釜液从塔底出口管流出，一定条件下，釜液会在出口管中心形成一个向下的漩涡流，使塔釜液面不稳定且能带出气体。如果出口管路有泵，气体进入泵内会影响泵的正常运转。所以一般釜液出口部还应装设防涡流挡板。当介质中带有固体沉降物时，应采用出口管伸入塔内的结构，采用图 5-51 结构；对于介质较清洁的场合，采用如图 5-52 所示结构。
 
-![图片](https://pic3.zhimg.com/v2-ca7a8ab9aa370ae1f3f5e0e37b2769f1.webp)
+![图片](assets/images/v2-ca7a8ab9aa370ae1f3f5e0e37b2769f1-8f2683f2da.webp)
 
 **图 5-50　填料塔底的液体出口管**
 
-![图片](https://pic2.zhimg.com/v2-faea428215748e49935d70ccbd0c6a8c.webp)
+![图片](assets/images/v2-faea428215748e49935d70ccbd0c6a8c-df2589cf86.webp)
 
 **图 5-51　防涡板结构型式 1**
 
-![图片](https://pic4.zhimg.com/v2-69fb52b12fd8abac7822c76e6a09d766.webp)
+![图片](assets/images/v2-69fb52b12fd8abac7822c76e6a09d766-72a2855e58.webp)
 
 **图 5-52　防涡板结构型式 2**
 
@@ -1008,11 +1008,11 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 丝网除沫器的网块结构有盘形和条形两种。盘形结构采用波纹形丝网缠绕至所需要的直径。网块的厚度等于丝网的宽度。条形网块结构是采用条形波纹形丝网一层层平铺至所需的厚度，然后上、下各放置一块隔栅板。再使用定距杆使其连成一整体。图 5-53 为用于小直径塔的缩径型丝网除沫器，这种结构其丝网块直径小于设备内直径，需要另加一圆筒短节（升气管）以安放网块。图 5-54 为可用于大直径塔设备的全径型丝网除沫器。丝网与上、下栅板分块制作，每一块应能通过人孔在塔内安装。
 
-![图片](https://pic1.zhimg.com/v2-ab7a40706eb334628c563f85322ca8fc.webp)
+![图片](assets/images/v2-ab7a40706eb334628c563f85322ca8fc-385c695636.webp)
 
 **图 5-53　缩径型丝网除沫器**
 
-![图片](https://pic4.zhimg.com/v2-f1dd52f67ff0bf1449a9cc3df6fc04f1.webp)
+![图片](assets/images/v2-f1dd52f67ff0bf1449a9cc3df6fc04f1-ab90c8efcd.webp)
 
 **图 5-54　全径型丝网除沫器**
 
@@ -1022,7 +1022,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 折流板式除沫器，如图 5-55 所示。折板由 50mm×50mm×3mm 的角钢制成。夹带液体的气体通过角钢通道时，由于碰撞及惯性作用而达到截留及惯性分离。分离下来的液体由导液管与进料一起进入分布器，一般情况下，它可除去直径为 5×10<sup>-5</sup>m 以上的液滴，压力降为 50～100Pa。这种除沫装置的结构简单，不易堵塞，但金属的消耗量大，造价较高，因此逐渐被丝网除沫器所取代。
 
-![图片](https://pic4.zhimg.com/v2-db20ac0a6027f305c9bf7d367ef21330.webp)
+![图片](assets/images/v2-db20ac0a6027f305c9bf7d367ef21330-01b1d99b50.webp)
 
 **图 5-55　折流板式除沫器**
 
@@ -1030,7 +1030,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 图 5-56 为一旋流板式除沫器。它由固定的叶片组成如风车状。夹带液滴的气体通过叶片时产生旋转和离心运动。在离心力的作用下将液滴甩至塔壁，从而实现气-液分离。除沫效率可达 95％。
 
-![图片](https://pic1.zhimg.com/v2-bc8974b47e2eaaa61ceb37b67725d838.webp)
+![图片](assets/images/v2-bc8974b47e2eaaa61ceb37b67725d838-81ea7f1910.webp)
 
 **图 5-56　旋流板式除沫器**
 
@@ -1046,7 +1046,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 裙座的结构如图 5-57 所示。不管是圆筒形还是圆锥形裙座，均由裙座筒体、基础环、地脚螺栓座、人孔、排气孔、引出管通道、保温支承圈等组成。
 
-![图片](https://pic2.zhimg.com/v2-77bc820f51d9779ee9951652828ed494.webp)
+![图片](assets/images/v2-77bc820f51d9779ee9951652828ed494-36bb5da60b.webp)
 
 **图 5-57　裙座的结构**
 
@@ -1054,7 +1054,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 裙座与塔体连接一般采用焊接，根据接头形式不同分为对接和搭接。采用对接接头时，如图 5-58（a）所示，裙座筒体外径与塔体下封头外径相等，且焊缝必须采用全熔透的连续焊；采用搭接接头时，搭接部位可在下封头上也可在塔体上。焊缝的具体位置及尺寸要求见图 5-58（b）和图 5-58（c），搭接焊缝必须全部填满。
 
-![图片](https://pic2.zhimg.com/v2-39f360edf0fc439995e2112667e6ed99.webp)
+![图片](assets/images/v2-39f360edf0fc439995e2112667e6ed99-803150ac8b.webp)
 
 **图 5-58　裙座与塔体焊缝**
 
@@ -1072,7 +1072,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 常用的人孔有垂直吊盖人孔及回转盖人孔，图 5-59 为一常用的回转盖快开人孔的结构。
 
-![图片](https://pic3.zhimg.com/v2-96895bc41180b99cf26584ee246845e0.webp)
+![图片](assets/images/v2-96895bc41180b99cf26584ee246845e0-01d35c43a2.webp)
 
 **图 5-59　回转盖快开人孔**
 
@@ -1086,7 +1086,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 手孔是指手和手提灯能伸入的设备孔口，用于不便进入或不必进入设备就能清理、检查或修理的场合。具体结构见图 5-60。
 
-![图片](https://pic4.zhimg.com/v2-97da6fa216c05c25e8ca09fe4185779d.webp)
+![图片](assets/images/v2-97da6fa216c05c25e8ca09fe4185779d-e55defbe6f.webp)
 
 **图 5-60　手孔**
 
@@ -1100,7 +1100,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 吊柱的结构如图 5-61 所示。其中吊柱管通常采用 20 号无缝钢管，其他部件可采用 Q235-A 和 Q235-AF。吊柱与塔连接的衬板应与塔体材料相同。此种结构尺寸参数已制定成系列标准。
 
-![图片](https://pic4.zhimg.com/v2-de035141678b5102bcc4fe24b91f36d0.webp)
+![图片](assets/images/v2-de035141678b5102bcc4fe24b91f36d0-16be8be34f.webp)
 
 **图 5-61　吊柱的结构**
 
@@ -1116,7 +1116,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 对于小型塔，回流冷凝器一般安装在塔顶，冷凝液由重力作用回流入塔，如图 5-62（a）、（b）所示。
 
-![图片](https://pic2.zhimg.com/v2-f692b906e2bdb509ba381b6a404abcc2.webp)
+![图片](assets/images/v2-f692b906e2bdb509ba381b6a404abcc2-8e98c642e3.webp)
 
 **图 5-62　塔顶回流冷凝器**
 
@@ -1142,15 +1142,15 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 除热流量很小的情况外，再沸器一般都安装于塔外，以便于安装检修和更换再沸器，其传热面积也应有足够的裕度。其工艺设计在第 3 章中已有详细介绍。其工艺流程及安装形式见图 5-63～ 图 5-65。
 
-![图片](https://pic3.zhimg.com/v2-50f43ca07f34126cdce9a83630c4a1a9.webp)
+![图片](assets/images/v2-50f43ca07f34126cdce9a83630c4a1a9-dfe6062193.webp)
 
 **图 5-63　内置管式和釜式再沸器**
 
-![图片](https://pic1.zhimg.com/v2-944da3796d33cd443f1957d232a084ff.webp)
+![图片](assets/images/v2-944da3796d33cd443f1957d232a084ff-c63a2e68ee.webp)
 
 **图 5-64　热虹吸式再沸器**
 
-![图片](https://pic4.zhimg.com/v2-5892987781030d258283f18a0759fade.webp)
+![图片](assets/images/v2-5892987781030d258283f18a0759fade-a03d220835.webp)
 
 **图 5-65　强制循环式再沸器**
 
@@ -1168,9 +1168,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ① 组分的饱和蒸气压（见表 5-15）
 
-**表 5-15　组分的饱和蒸气压![图片](https://pic2.zhimg.com/v2-dd597ba1351e69554229341929d47fef.webp)**
+**表 5-15　组分的饱和蒸气压![图片](assets/images/v2-dd597ba1351e69554229341929d47fef-6ad5e4c020.webp)**
 
-![图片](https://pic3.zhimg.com/v2-1413898241c77b6d545b3e6493ae346f.webp)
+![图片](assets/images/v2-1413898241c77b6d545b3e6493ae346f-366ff92a04.webp)
 
 注：1mmHg=133.322Pa。
 
@@ -1178,7 +1178,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **表 5-16　组分的液相密度*ρ***
 
-![图片](https://pic4.zhimg.com/v2-c0026df7c268edcc9c54c5fd495fd29c.webp)
+![图片](assets/images/v2-c0026df7c268edcc9c54c5fd495fd29c-8da0b4d9f8.webp)
 
 将表 5-16 的数据关联成下式
 
@@ -1192,17 +1192,17 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **表 5-17　组分的表面张力*σ***
 
-![图片](https://pic3.zhimg.com/v2-0af3eee4b1ae80994d3ee9cc7f68a2da.webp)
+![图片](assets/images/v2-0af3eee4b1ae80994d3ee9cc7f68a2da-f9661e6e25.webp)
 
 双组分混合液体的表面张力*σ*<sub>m</sub>可按下式计算
 
-![图片](https://pic3.zhimg.com/v2-b6f7b71de1174496d6880be53359bc17.webp)
+![图片](assets/images/v2-b6f7b71de1174496d6880be53359bc17-4294f4c760.webp)
 
 式中，*x*<sub>A</sub>、*x*<sub>B</sub>为 A、B 组分的摩尔分数。
 
 ④ 氯苯的汽化潜热　常压沸点下的汽化潜热为 35.3×10<sup>3</sup>kJ/kmol。纯组分的汽化潜热与温度的关系可用下式表示：
 
-![图片](https://pic4.zhimg.com/v2-a228217930205cea3c840afec256c9e8.webp)
+![图片](assets/images/v2-a228217930205cea3c840afec256c9e8-ceae8bb1b2.webp)
 
 ⑤ 其他物性数据可查化工原理附录。
 
@@ -1214,7 +1214,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 原料液经卧式列管式预热器预热至泡点后送入连续板式精馏塔（筛板塔），塔顶上升蒸汽流采用列管式全凝器冷凝后流入回流罐，冷凝液用泵强制循环，一部分作为回流液，其余作为产品经冷却后送至苯液贮罐；塔釜采用热虹吸立式再沸器提供汽相流，塔釜产品经卧式列管式冷却器冷却后送入氯苯液贮罐。流程见图 5-66。
 
-![图片](https://pic3.zhimg.com/v2-b1baaff85ac2d14f97d1e73a18ef3fcc.webp)
+![图片](assets/images/v2-b1baaff85ac2d14f97d1e73a18ef3fcc-800f4760fa.webp)
 
 **图 5-66　苯-氯苯精馏控制工艺流程**
 
@@ -1224,7 +1224,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 苯和氯苯的摩尔质量分别为 78.11kg/kmol 和 112.61kg/kmol。
 
-![图片](https://pic3.zhimg.com/v2-ba26c7e5f5f5bdac32a58e60261c3235.webp)
+![图片](assets/images/v2-ba26c7e5f5f5bdac32a58e60261c3235-d5658a8fb7.webp)
 
 2.平均摩尔质量
 
@@ -1240,7 +1240,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 全塔物料衡算：
 
-![图片](https://pic1.zhimg.com/v2-6f279f5b9311603db05fe8ddc998e2f8.webp)
+![图片](assets/images/v2-6f279f5b9311603db05fe8ddc998e2f8-fbded92bc5.webp)
 
 **三、塔板数的确定**
 
@@ -1252,11 +1252,11 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 根据苯-氯苯的相平衡数据，利用泡点方程和露点方程求取*x*-*y*。
 
-依据![图片](https://pic1.zhimg.com/v2-ccea7a15709cc33e7e7beafe5bbf67d3.webp)，将所得计算结果列表见表 5-18。
+依据![图片](assets/images/v2-ccea7a15709cc33e7e7beafe5bbf67d3-1d770316fc.webp)，将所得计算结果列表见表 5-18。
 
 **表 5-18　苯-氯苯的相平衡数据**
 
-![图片](https://pic3.zhimg.com/v2-fac682ab3711c4a4ec0d86660054f670.webp)
+![图片](assets/images/v2-fac682ab3711c4a4ec0d86660054f670-3f73594687.webp)
 
 本题中，塔内压力接近常压（实际上略高于常压），而表中所给为常压下的相平衡数据，因为操作压力偏离常压很小，所以其对*x*-*y*平衡关系的影响完全可以忽略。
 
@@ -1264,13 +1264,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 将表 5-18 中数据作图得*x*-*y*曲线（见图 5-67）及*t*-*x*（*y*）曲线（见图 5-68）。在*x*-*y*图上，因*q*=1，查得*y*<sub>e</sub>=0.935，而*x*<sub>e</sub>=*x*<sub>F</sub>=0.728，*x*<sub>D</sub>=0.986，故有
 
-![图片](https://pic4.zhimg.com/v2-153bd1564d98e7e101e93000b03d1dc8.webp)
+![图片](assets/images/v2-153bd1564d98e7e101e93000b03d1dc8-8b88c22705.webp)
 
-![图片](https://pic3.zhimg.com/v2-37ec5251f9d67c55342d72e463165647.webp)
+![图片](assets/images/v2-37ec5251f9d67c55342d72e463165647-572fb5febd.webp)
 
 **图 5-67　苯-氯苯物系精馏分离理论塔板数的图解**
 
-![图片](https://pic1.zhimg.com/v2-95aa67091d4268b09b436dcf16973fae.webp)
+![图片](assets/images/v2-95aa67091d4268b09b436dcf16973fae-b83c9e3106.webp)
 
 **图 5-68　苯-氯苯物系的温度组成**
 
@@ -1280,7 +1280,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 精馏段操作线为
 
-![图片](https://pic1.zhimg.com/v2-ccc62e51b5f2df042d4dfdd2d73ab69b.webp)
+![图片](assets/images/v2-ccc62e51b5f2df042d4dfdd2d73ab69b-22a2a57a71.webp)
 
 提馏段操作线为过（0.00288，0.00288）和（0.728，0.900）两点的直线。
 
@@ -1352,29 +1352,29 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *ρ*<sub>LD，B</sub>=1124.4-1.0657*t*=1124.4-1.0657×80=1039.1kg/m<sup>3</sup>
 
-![图片](https://pic2.zhimg.com/v2-712a7a7cb6b0ef54b8c1f5498445d614.webp)
+![图片](assets/images/v2-712a7a7cb6b0ef54b8c1f5498445d614-45b5c047dd.webp)
 
 进料板：*ρ*<sub>LF，A</sub>=912.13-1.1886*t*=912.13-1.1886×88=807.5kg/m<sup>3</sup>
 
 *ρ*<sub>LF，B</sub>=1124.4-1.0657*t*=1124.4-1.0657×88=1030.6kg/m<sup>3</sup>
 
-![图片](https://pic2.zhimg.com/v2-a5189a83a90211aec4fe930047aefb9e.webp)
+![图片](assets/images/v2-a5189a83a90211aec4fe930047aefb9e-6229902ad4.webp)
 
 精馏段：*ρ*<sub>L，m</sub>=（820.5+873.7）/2=847.1kg/m<sup>3</sup>
 
 ② 汽相平均密度*ρ*<sub>V，m</sub>
 
-![图片](https://pic4.zhimg.com/v2-7d6ec604253d14cbccb45488dd7c1dd5.webp)
+![图片](assets/images/v2-7d6ec604253d14cbccb45488dd7c1dd5-45daacc792.webp)
 
 （5）液体的平均表面张力*σ*<sub>m</sub>
 
 塔顶：　*σ*<sub>D，A</sub>=21.08mN/m；*σ*<sub>D，B</sub>=26.02mN/m（80℃）
 
-![图片](https://pic4.zhimg.com/v2-3ec12c511857acdc7cb1e8b3ac97b7a6.webp)
+![图片](assets/images/v2-3ec12c511857acdc7cb1e8b3ac97b7a6-30cafd61b6.webp)
 
 进料板：*σ*<sub>F，A</sub>=20.20mN/m；*σ*<sub>F，B</sub>=25.34mN/m（88℃）
 
-![图片](https://pic2.zhimg.com/v2-ccb93dba6acb5777838d6821b1fb6ba6.webp)
+![图片](assets/images/v2-ccb93dba6acb5777838d6821b1fb6ba6-85b5cc3dae.webp)
 
 精馏段：*σ*<sub>m</sub>=（21.14+21.38）/2=21.26mN/m
 
@@ -1392,13 +1392,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 汽相摩尔流率*V*=（*R*+1）*D*=1.492×157.73=235.33kmol/h
 
-汽相体积流量![图片](https://pic3.zhimg.com/v2-79bb270aeaf5c61322679a5fde38e494.webp)
+汽相体积流量![图片](assets/images/v2-79bb270aeaf5c61322679a5fde38e494-dfb16c3aed.webp)
 
 汽相体积流量*V*<sub>h</sub>=1.795m<sup>3</sup>/s=6462m<sup>3</sup>/h
 
 液相回流摩尔流率*L*=*RD*=0.492×157.73=77.60kmol/h
 
-液相体积流量![图片](https://pic4.zhimg.com/v2-b1707177711e63244e766a6af9ce2064.webp)
+液相体积流量![图片](assets/images/v2-b1707177711e63244e766a6af9ce2064-2baed42105.webp)
 
 液相体积流量*L*<sub>h</sub>=0.002133m<sup>3</sup>/s=7.680m<sup>3</sup>/h
 
@@ -1414,19 +1414,19 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ② 按 Smith 法求取允许的空塔气速*u*<sub>max</sub>（即泛点气速*u*<sub>F</sub>）
 
-![图片](https://pic3.zhimg.com/v2-6a6316b185f2c83b5e3ca86b3e494087.webp)
+![图片](assets/images/v2-6a6316b185f2c83b5e3ca86b3e494087-5a4e6bc174.webp)
 
 查 Smith 通用关联图 5-40，得*C*<sub>20</sub>=0.0925
 
-负荷因子 　　 ![图片](https://pic2.zhimg.com/v2-5736692a4741975691d12d7108c6568a.webp)
+负荷因子 　　 ![图片](assets/images/v2-5736692a4741975691d12d7108c6568a-94f64f852e.webp)
 
-泛点气速 　　 ![图片](https://pic3.zhimg.com/v2-6ba3513c11782619f7131a978c92107a.webp)
+泛点气速 　　 ![图片](assets/images/v2-6ba3513c11782619f7131a978c92107a-eb727c6d04.webp)
 
 ③ 操作气速，取*u*=0.7*u*<sub>max</sub>=1.12m/s。
 
 ④ 精馏段的塔径
 
-![图片](https://pic3.zhimg.com/v2-c4a585beaa69dd37938f35b0a1f851d8.webp)
+![图片](assets/images/v2-c4a585beaa69dd37938f35b0a1f851d8-bbec30ff2c.webp)
 
 圆整取*D*=1600mm，此时的操作气速*u*=0.893m/s。
 
@@ -1444,7 +1444,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 对平直堰　　*h*<sub>ow</sub>=0.00284*E*（*L*<sub>h</sub>/*L*<sub>w</sub>）<sup>2/3</sup>
 
-由*L*<sub>w</sub>/*D*=0.7 及![图片](https://pic2.zhimg.com/v2-e0903cd39d29c6b5145350f0b6ef7cdf.webp)，查图 5-30 得*E*=1.02，于是：
+由*L*<sub>w</sub>/*D*=0.7 及![图片](assets/images/v2-e0903cd39d29c6b5145350f0b6ef7cdf-6c35b2adfd.webp)，查图 5-30 得*E*=1.02，于是：
 
 *h*<sub>ow</sub>=0.00284×1.02×（7.680/1.12）<sup>2/3</sup>=0.0104m>0.006m（满足要求）
 
@@ -1458,9 +1458,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *τ*=*A*<sub>f</sub>*H*<sub>T</sub>/*L*<sub>s</sub>=0.181×0.5/0.00213=42.49s>5s（满足要求）
 
-④ 降液管的底隙高度*h*<sub>o</sub>　液体通过降液管底隙的流速一般为 0.07～0.25m/s，取液体通过降液管底隙的流速![图片](https://pic3.zhimg.com/v2-6841bb4150ba13d2b2c09ba3abe5be34.webp)=0.08m/s，则
+④ 降液管的底隙高度*h*<sub>o</sub>　液体通过降液管底隙的流速一般为 0.07～0.25m/s，取液体通过降液管底隙的流速![图片](assets/images/v2-6841bb4150ba13d2b2c09ba3abe5be34-7f343046de.webp)=0.08m/s，则
 
-![图片](https://pic2.zhimg.com/v2-d4ab7bf54d50a625301d0aacba893524.webp)
+![图片](assets/images/v2-d4ab7bf54d50a625301d0aacba893524-913aab0466.webp)
 
 （2）塔板布置
 
@@ -1476,7 +1476,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ③ 开孔区面积*A*<sub>a</sub>
 
-![图片](https://pic4.zhimg.com/v2-e27701a90f8dd4347b6d9ce5ff09d1b1.webp)
+![图片](assets/images/v2-e27701a90f8dd4347b6d9ce5ff09d1b1-08d64673a9.webp)
 
 式中　　*x*=*D*/2-（*W*<sub>d</sub>+*W*<sub>s</sub>）=0.8-（0.224+0.100）=0.476m
 
@@ -1486,9 +1486,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 取筛孔的孔径*d*<sub>o</sub>=5mm，正三角形排列，筛板采用碳钢，其厚度*δ*=3mm，且取*t*/*d*<sub>o</sub>=3.0，故孔心距*t*=3×5=15mm。
 
-每层塔板的开孔数![图片](https://pic2.zhimg.com/v2-e55c446fdb0bb767e148f078581b804a.webp)
+每层塔板的开孔数![图片](assets/images/v2-e55c446fdb0bb767e148f078581b804a-edbfe19941.webp)
 
-每层塔板的开孔率![图片](https://pic2.zhimg.com/v2-65da4cdbb5fb95ceb477777f50b7c00b.webp)（*φ*应在 5％～15％，故满足要求）
+每层塔板的开孔率![图片](assets/images/v2-65da4cdbb5fb95ceb477777f50b7c00b-a58f376a00.webp)（*φ*应在 5％～15％，故满足要求）
 
 每层塔板的开孔面积*A*<sub>o</sub>=*φ**A*<sub>a</sub>=0.101×1.304=0.132m<sup>2</sup>
 
@@ -1506,7 +1506,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 （1）气体通过干板的压降*h*<sub>c</sub>
 
-![图片](https://pic4.zhimg.com/v2-eba8126dbe30cce45d6bf296c7131359.webp)
+![图片](assets/images/v2-eba8126dbe30cce45d6bf296c7131359-5ac054add4.webp)
 
 式中，孔流系数*C*<sub>o</sub>由*d*<sub>o</sub>/*δ*=5/3=1.67 查图 5-34 得出，*C*<sub>o</sub>=0.8。
 
@@ -1516,9 +1516,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 式中，充气系数*β*的求取如下：气体通过有效流通截面积的气速*u*<sub>a</sub>，对单流型塔板有
 
-![图片](https://pic1.zhimg.com/v2-6a230b26b594fa8864e699509ba8dccc.webp)
+![图片](assets/images/v2-6a230b26b594fa8864e699509ba8dccc-4f94e1377d.webp)
 
-动能因子![图片](https://pic4.zhimg.com/v2-04882da9c9edd2cae7560e18b802641b.webp)
+动能因子![图片](assets/images/v2-04882da9c9edd2cae7560e18b802641b-af9beeff7a.webp)
 
 查图 5-35 得，*β*=0.57（一般可近似取*β*=0.5～0.6）。
 
@@ -1534,9 +1534,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 2.雾沫夹带量*e*<sub>V</sub>的验算
 
-![图片](https://pic3.zhimg.com/v2-60f26509311b55fda6bb374d54d62826.webp)
+![图片](assets/images/v2-60f26509311b55fda6bb374d54d62826-ac401d4170.webp)
 
-![图片](https://pic4.zhimg.com/v2-5a9ac78827cdf83660cdc1def30ed1ee.webp)
+![图片](assets/images/v2-5a9ac78827cdf83660cdc1def30ed1ee-861f5c5e2a.webp)
 
 式中，取板上泡沫层高度*H*<sub>f</sub>=2.5*h*<sub>L</sub>，验算结果表明不会产生过量的雾沫夹带。
 
@@ -1544,13 +1544,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 漏液点气速*u*<sub>om</sub>。按式（5-34）计算漏液点气速。
 
-![图片](https://pic4.zhimg.com/v2-c114c97b75fbf3349c313cc4239a953a.webp) 　　 （5-34）
+![图片](assets/images/v2-c114c97b75fbf3349c313cc4239a953a-9ed3836bf8.webp) 　　 （5-34）
 
-![图片](https://pic1.zhimg.com/v2-7c2522945e1df2e440554e5b8b1d35fa.webp)
+![图片](assets/images/v2-7c2522945e1df2e440554e5b8b1d35fa-73d3a2f6de.webp)
 
-![图片](https://pic1.zhimg.com/v2-487d80646946dcb45b73eb455c5896d1.webp)
+![图片](assets/images/v2-487d80646946dcb45b73eb455c5896d1-9930c3a1f0.webp)
 
-筛板的稳定性系数![图片](https://pic3.zhimg.com/v2-8a51cd8861f08741897c537278534a1b.webp)（不会产生过量液漏）
+筛板的稳定性系数![图片](assets/images/v2-8a51cd8861f08741897c537278534a1b-72d991f198.webp)（不会产生过量液漏）
 
 4.液泛的验算
 
@@ -1558,7 +1558,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *H*<sub>d</sub>=*h*<sub>f</sub>+*h*<sub>L</sub>+*h*<sub>d</sub>
 
-![图片](https://pic3.zhimg.com/v2-c99e61a493e8351b93523d8cc742ed95.webp)
+![图片](assets/images/v2-c99e61a493e8351b93523d8cc742ed95-60dc97c1c3.webp)
 
 *H*<sub>d</sub>=0.0846+0.06+0.00098=0.146m
 
@@ -1576,23 +1576,23 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 1.雾沫夹带线
 
-![图片](https://pic3.zhimg.com/v2-eda43b12d98f55516f58b70fab6a9c3c.webp) 　　 （5-27）
+![图片](assets/images/v2-eda43b12d98f55516f58b70fab6a9c3c-d03afe2cb8.webp) 　　 （5-27）
 
-式中 　　 ![图片](https://pic1.zhimg.com/v2-7b9c988851d0dce0bb5cf3a5401f7d67.webp)
+式中 　　 ![图片](assets/images/v2-7b9c988851d0dce0bb5cf3a5401f7d67-a27e039a0a.webp)
 
-![图片](https://pic3.zhimg.com/v2-35ed3c41829270f0d76745e1dbaa2e2e.webp)
+![图片](assets/images/v2-35ed3c41829270f0d76745e1dbaa2e2e-d67e4fae29.webp)
 
 将已知数据代入式（5-27）
 
-![图片](https://pic3.zhimg.com/v2-5258971039d5e25e5390d407ae87e9b5.webp)
+![图片](assets/images/v2-5258971039d5e25e5390d407ae87e9b5-d24c9b67d1.webp)
 
-化简得 　　 ![图片](https://pic3.zhimg.com/v2-cbbffe0dfddab211c4c9b30fb15ce7eb.webp) 　　 （a）
+化简得 　　 ![图片](assets/images/v2-cbbffe0dfddab211c4c9b30fb15ce7eb-8f55e4ce87.webp) 　　 （a）
 
 在操作范围内，任取几个*L*<sub>s</sub>值，依式（a）算出对应的*V*<sub>s</sub>值，列于表 5-19。
 
 **表 5-19　式（a）中的*V*<sub>s</sub>-*L*<sub>s</sub>关系数据**
 
-![图片](https://pic1.zhimg.com/v2-4b293d5d6f75a4eabfda23ae232aacbc.webp)
+![图片](assets/images/v2-4b293d5d6f75a4eabfda23ae232aacbc-f59ad4271e.webp)
 
 依据表中数据在图 5-69 中作出雾沫夹带线 ①。
 
@@ -1600,41 +1600,41 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *Φ*（*H*<sub>T</sub>+*h*<sub>w</sub>）=*h*<sub>f</sub>+*h*<sub>w</sub>+*h*<sub>ow</sub>+*h*<sub>d</sub>　　（5-20）
 
-![图片](https://pic2.zhimg.com/v2-d3a38ccb478e093ee3728253fd8bdab0.webp)
+![图片](assets/images/v2-d3a38ccb478e093ee3728253fd8bdab0-698410b4df.webp)
 
-![图片](https://pic2.zhimg.com/v2-b3be19b2526dd52b208b81686ef6e052.webp) 　　 （b）
+![图片](assets/images/v2-b3be19b2526dd52b208b81686ef6e052-809db2cde8.webp) 　　 （b）
 
 在操作范围内，任取几个*L*<sub>s</sub>值，依式（b）算出对应的*V*<sub>s</sub>值，列于表 5-20。
 
 **表 5-20　式（b）中的*V*<sub>s</sub>-*L*<sub>s</sub>关系数据**
 
-![图片](https://pic4.zhimg.com/v2-284d810ab265a7a41e4b886d060d2a8b.webp)
+![图片](assets/images/v2-284d810ab265a7a41e4b886d060d2a8b-282028949e.webp)
 
 依据表中数据在图 5-69 中作出液泛线 ②。
 
 3.液相负荷上限线
 
-![图片](https://pic4.zhimg.com/v2-b63450373b971253e947cad3bd505756.webp) 　　 （c）
+![图片](assets/images/v2-b63450373b971253e947cad3bd505756-2460d803c0.webp) 　　 （c）
 
 依式（c）在图 5-69 中作出液相负荷上限线 ③。
 
 4.漏液线（气相负荷下限线）
 
-![图片](https://pic4.zhimg.com/v2-a8312114626ee8b13851ab39bb50ead3.webp)
+![图片](assets/images/v2-a8312114626ee8b13851ab39bb50ead3-344c3fa60f.webp)
 
 漏液点气速
 
-![图片](https://pic4.zhimg.com/v2-f54caf6b288fa79272e372d9c2d7b21c.webp)
+![图片](assets/images/v2-f54caf6b288fa79272e372d9c2d7b21c-518e8b276d.webp)
 
 *V*<sub>s，min</sub>=*A*<sub>o</sub>*u*<sub>om</sub>，整理得
 
-![图片](https://pic3.zhimg.com/v2-28004381e17e91b43461b910db7c62c3.webp) 　　 （d）
+![图片](assets/images/v2-28004381e17e91b43461b910db7c62c3-88ac6dc5ec.webp) 　　 （d）
 
 在操作范围内，任取几个*L*<sub>s</sub>值，依式（d）算出对应的*V*<sub>s</sub>值列于表 5-21。
 
 **表 5-21　式（d）中的*V*<sub>s</sub>-*L*<sub>s</sub>关系数据**
 
-![图片](https://pic3.zhimg.com/v2-3e4b774419e9ed4dff22f017128ef1cc.webp)
+![图片](assets/images/v2-3e4b774419e9ed4dff22f017128ef1cc-805bac591a.webp)
 
 依据表中数据在图 5-69 中作出漏液线 ④。
 
@@ -1642,13 +1642,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 取平堰堰上液层高度*h*<sub>ow</sub>=0.006m，*E*≈1.0。
 
-![图片](https://pic1.zhimg.com/v2-5875f33df716be5ddca7a310f64efd4c.webp)
+![图片](assets/images/v2-5875f33df716be5ddca7a310f64efd4c-c9c27218e5.webp)
 
 *L*<sub>s，min</sub>=9.55×10<sup>-4</sup>m<sup>3</sup>/s　　（e）
 
 依式（e）在图 5-69 中作出液相负荷下限线 ⑤。
 
-![图片](https://pic2.zhimg.com/v2-685aed559faebaf476458be0fe8794a5.webp)
+![图片](assets/images/v2-685aed559faebaf476458be0fe8794a5-34281bd9f6.webp)
 
 **图 5-69　精馏段塔板负荷性能**
 
@@ -1660,13 +1660,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 从图中可以看出，操作线的上限由液泛所控制，下限由漏液所控制，其操作弹性为
 
-![图片](https://pic3.zhimg.com/v2-b99cb149d988ed31418379a024e29bfb.webp)
+![图片](assets/images/v2-b99cb149d988ed31418379a024e29bfb-5b91e6b077.webp)
 
 提馏段的工艺计算过程与精馏段相同，此处略，仅将提馏段工艺计算结果汇总于表 5-22。
 
 **表 5-22　精馏塔的设计计算结果汇总一览表**
 
-![图片](https://pic2.zhimg.com/v2-2d08dcafc56f5d59752bdfb9e0617c26.webp)
+![图片](assets/images/v2-2d08dcafc56f5d59752bdfb9e0617c26-de0567093d.webp)
 
 **九、精馏塔的设计计算结果汇总一览表**（见表 5-22）
 
@@ -1710,7 +1710,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **十一、精馏塔设计工艺条简图**（见图 5-70）
 
-![图片](https://pic2.zhimg.com/v2-39a549fe6a7bfaa906d0069b562b5c89.webp)
+![图片](assets/images/v2-39a549fe6a7bfaa906d0069b562b5c89-81bd0c5413.webp)
 
 **图 5-70　精馏塔设计工艺条简图**
 
@@ -1726,9 +1726,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 乙醇和水的摩尔质量分别为 46.07kg/kmol 和 18.01kg/kmol。
 
-![图片](https://pic3.zhimg.com/v2-22875f1a14367b30d259d7fc5e4f1bff.webp)
+![图片](assets/images/v2-22875f1a14367b30d259d7fc5e4f1bff-ec2daa6166.webp)
 
-![图片](https://pic1.zhimg.com/v2-8d7cd57cf982aff7aba34430407814ec.webp)
+![图片](assets/images/v2-8d7cd57cf982aff7aba34430407814ec-6cb9787491.webp)
 
 2.平均摩尔质量
 
@@ -1746,7 +1746,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 根据乙醇-水物系的特点，本设计采用低压蒸汽直接加热，加热蒸汽质量流率设为*G*『（kg/h），摩尔流率设为*G*（kmol/h），全塔物料衡算
 
-![图片](https://pic1.zhimg.com/v2-3598d8437f37ac4e7b14fc2d05ec5611.webp)
+![图片](assets/images/v2-3598d8437f37ac4e7b14fc2d05ec5611-f7a14b711b.webp)
 
 **二、塔板数的确定**
 
@@ -1756,7 +1756,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **表 5-23　常压下乙醇-水系统的*t*-*x*（*y*）数据**
 
-![图片](https://pic4.zhimg.com/v2-4b1fe629f1cf508ed8d49f90322d591b.webp)
+![图片](assets/images/v2-4b1fe629f1cf508ed8d49f90322d591b-9a5505c2af.webp)
 
 本题中，塔内压力接近于常压（实际上略高于常压），而表中所给为常压下的相平衡数据，因为操作压力偏离常压很小，所以其对*x*-*y*平衡关系的影响完全可以忽略。
 
@@ -1764,7 +1764,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 将表 5-24 中数据作图得*x*-*y*曲线及*t*-*x*（*y*）曲线，见图 5-71。为便于计算机计算，在乙醇-水物系的*x*-*y*曲线中，以*A*（0.124，0.470）点为分界线，将该曲线分成*OA*和*AB*两段，将其对应段曲线拟合成以下两式表示。
 
-![图片](https://pic3.zhimg.com/v2-2e8cacf49e721e700a78bb8c5e3aebeb.webp)
+![图片](assets/images/v2-2e8cacf49e721e700a78bb8c5e3aebeb-7dc998bea4.webp)
 
 **图 5-71　乙醇-水物系的*x*-*y*曲线及*t*-*x*（*y*）曲线**
 
@@ -1774,7 +1774,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ① 确定最小回流比*R*<sub>m</sub>　在*x*-*y*图上，过点*C*（0.860，0.860）作相平衡曲线的切线*CD*，与*y*轴的交点为*D*（0，0.2），则
 
-![图片](https://pic4.zhimg.com/v2-83e0c0386e540266def12bbeb4c7a42c.webp)
+![图片](assets/images/v2-83e0c0386e540266def12bbeb4c7a42c-c8d733ad26.webp)
 
 ② 操作回流比*R*　取操作的回流比为最小回流比的 1.5 倍，即
 
@@ -1784,11 +1784,11 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ① 精馏段操作线
 
-![图片](https://pic1.zhimg.com/v2-e864b347b3f2bd55db8c0bea635e4440.webp)
+![图片](assets/images/v2-e864b347b3f2bd55db8c0bea635e4440-78bca99411.webp)
 
 ② 提馏段操作线　因泡点进料，将*x*<sub>F</sub>=0.174 代入精馏段操作线方程，解得精馏段操作线与*q*线的交点为（0.174，0.289）。设提馏段操作线为*y*=*ax*+*b*，而提馏段操作线为过（0.000783，0）和（0.174，0.289）两点的直线，固有
 
-![图片](https://pic4.zhimg.com/v2-61b20e243a66d1dbdb8cbf064b5b3b24.webp)
+![图片](assets/images/v2-61b20e243a66d1dbdb8cbf064b5b3b24-20954316ca.webp)
 
 即*y*=1.668*x*-0.00131。
 
@@ -1806,7 +1806,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **表 5-24　乙醇-水物系理论板数的逐板计算结果**
 
-![图片](https://pic3.zhimg.com/v2-87ce3a1f5be74365445bcc7b0aba0ecd.webp)
+![图片](assets/images/v2-87ce3a1f5be74365445bcc7b0aba0ecd-41ccd71e63.webp)
 
 注：逐板计算时，在跨越*x*=0.124 后，相平衡关系采用*AB*段拟合线。
 
@@ -1824,7 +1824,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 在 89℃ 下乙醇对水的相对挥发度（见表 5-24）为
 
-![图片](https://pic4.zhimg.com/v2-9e2324ce8a8c3d3166927841c2ba652c.webp)
+![图片](assets/images/v2-9e2324ce8a8c3d3166927841c2ba652c-4c61d6e763.webp)
 
 *E*<sub>T</sub>=51-32.5lg（*μ*<sub>L</sub>*α*）=51-32.5lg（0.325×8.206）=37.0％
 
@@ -1880,21 +1880,21 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **表 5-25　乙醇的密度和表面张力**
 
-![图片](https://pic1.zhimg.com/v2-e2597262d20b69324bebf4b2ccc1f39d.webp)
+![图片](assets/images/v2-e2597262d20b69324bebf4b2ccc1f39d-3da8b20361.webp)
 
 塔顶：查 78.2℃ 下乙醇和水的密度分别为 737kg/m<sup>3</sup>和 973kg/m<sup>3</sup>。
 
-![图片](https://pic2.zhimg.com/v2-f4aaa9dfe8c435d37a3750e211bd5397.webp)
+![图片](assets/images/v2-f4aaa9dfe8c435d37a3750e211bd5397-7afa481dee.webp)
 
 进料板：查 83.9℃ 下乙醇和水的密度分别为 733kg/m<sup>3</sup>和 969.3kg/m<sup>3</sup>。
 
-![图片](https://pic2.zhimg.com/v2-229a702e6d2451558dd02991f487993c.webp)
+![图片](assets/images/v2-229a702e6d2451558dd02991f487993c-0fd5389f78.webp)
 
 精馏段：*ρ*<sub>L，m</sub>=（747.9+871.0）/2=809.5kg/m<sup>3</sup>
 
 （2）汽相平均密度*ρ*<sub>V，m</sub>
 
-![图片](https://pic3.zhimg.com/v2-b50599a6c9a34c134859d5cb8596eb40.webp)
+![图片](assets/images/v2-b50599a6c9a34c134859d5cb8596eb40-047ed6eca8.webp)
 
 5.液体的平均表面张力*σ*<sub>m</sub>
 
@@ -1906,31 +1906,31 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 主体部分的摩尔体积
 
-![图片](https://pic3.zhimg.com/v2-241ea96edc68919496cbe8d0bf285041.webp)
+![图片](assets/images/v2-241ea96edc68919496cbe8d0bf285041-68320ab451.webp)
 
 塔顶实际液相组成由操作线方程求得
 
-![图片](https://pic1.zhimg.com/v2-ecc75d5ef2240e0ece949adf58c6d5fe.webp)
+![图片](assets/images/v2-ecc75d5ef2240e0ece949adf58c6d5fe-88fd74ced1.webp)
 
 即*x*<sub>o</sub>=0.860，*x*<sub>w</sub>=1-0.860=0.140。
 
 主体部分的*φ*<sub>w</sub>和*φ*<sub>o</sub>为
 
-![图片](https://pic4.zhimg.com/v2-eb6039cf63ba84bfdfc75bfa51d06c00.webp)
+![图片](assets/images/v2-eb6039cf63ba84bfdfc75bfa51d06c00-f5376ac6f3.webp)
 
 *φ*<sub>w</sub>=1-*φ*<sub>o</sub>=1-0.954=0.046
 
-![图片](https://pic4.zhimg.com/v2-e237894a12d21510cce4fa43fb64a8db.webp)（按表 1-13 规定，*q*=2）
+![图片](assets/images/v2-e237894a12d21510cce4fa43fb64a8db-18b3e481e0.webp)（按表 1-13 规定，*q*=2）
 
-![图片](https://pic3.zhimg.com/v2-f010bb1d76dd752aba969ab40c602c7d.webp)
+![图片](assets/images/v2-f010bb1d76dd752aba969ab40c602c7d-67ca544332.webp)
 
 *A*=*B*+*Q*=-2.654-0.00763=-2.662
 
-根据![图片](https://pic2.zhimg.com/v2-f72bd4fd67cc53ee4d54dffe922af631.webp)=-2.662 和*φ*<sub>sw</sub>+*φ*<sub>so</sub>=1 联立解得
+根据![图片](assets/images/v2-f72bd4fd67cc53ee4d54dffe922af631-f825dc58b5.webp)=-2.662 和*φ*<sub>sw</sub>+*φ*<sub>so</sub>=1 联立解得
 
 *φ*<sub>sw</sub>=0.0456，*φ*<sub>so</sub>=0.9544
 
-![图片](https://pic2.zhimg.com/v2-98694efacccf5bf57f597722bd6cd2f0.webp)
+![图片](assets/images/v2-98694efacccf5bf57f597722bd6cd2f0-3784b48ebc.webp)
 
 *σ*<sub>D，m</sub>=18.53mN/m
 
@@ -1948,21 +1948,21 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 主体部分的*φ*<sub>w</sub>和*φ*<sub>o</sub>
 
-![图片](https://pic4.zhimg.com/v2-a68e5bb7fe5acc853f0f7a8bfc2eb039.webp)
+![图片](assets/images/v2-a68e5bb7fe5acc853f0f7a8bfc2eb039-cb6fc99b65.webp)
 
 *φ*<sub>w</sub>=1-*φ*<sub>o</sub>=1-0.416=0.584
 
-![图片](https://pic1.zhimg.com/v2-dea5a61faa31941572d516232a0e04bf.webp)（按表 1-13 规定，*q*=2）
+![图片](assets/images/v2-dea5a61faa31941572d516232a0e04bf-760777d019.webp)（按表 1-13 规定，*q*=2）
 
-![图片](https://pic4.zhimg.com/v2-57e1605e06367b04c46a78643cccdd15.webp)
+![图片](assets/images/v2-57e1605e06367b04c46a78643cccdd15-1eba829180.webp)
 
 *A*=*B*+*Q*=-0.0863-0.00744=-0.0937
 
-根据![图片](https://pic3.zhimg.com/v2-0434e0415b3861a59832c62c30ad22c4.webp)和*φ*<sub>sw</sub>+*φ*<sub>so</sub>=1 联立解得
+根据![图片](assets/images/v2-0434e0415b3861a59832c62c30ad22c4-99a7320c16.webp)和*φ*<sub>sw</sub>+*φ*<sub>so</sub>=1 联立解得
 
 *φ*<sub>sw</sub>=0.581，*φ*<sub>so</sub>=0.419
 
-![图片](https://pic4.zhimg.com/v2-0bdda3af74798dccb7ff0151094b955d.webp)
+![图片](assets/images/v2-0bdda3af74798dccb7ff0151094b955d-4e9fec9449.webp)
 
 *σ*<sub>F，m</sub>=37.66mN/m
 
@@ -1990,19 +1990,19 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 汽相摩尔流率*V*=（*R*+1）*D*=（4.95+1）×29.66=176.48kmol/h
 
-汽相体积流量![图片](https://pic2.zhimg.com/v2-187127d76c744c574ce8728997360cc7.webp)
+汽相体积流量![图片](assets/images/v2-187127d76c744c574ce8728997360cc7-bc7031618d.webp)
 
 汽相体积流量*V*<sub>h</sub>=1.143m<sup>3</sup>/s=4114.8m<sup>3</sup>/h
 
 液相回流摩尔流率*L*=*RD*=4.95×29.66=146.82kmol/h
 
-液相体积流量![图片](https://pic1.zhimg.com/v2-88d0c9910c5f7098869063dd41351845.webp)
+液相体积流量![图片](assets/images/v2-88d0c9910c5f7098869063dd41351845-ee24488d88.webp)
 
 液相体积流量*L*<sub>h</sub>=0.00164m<sup>3</sup>/s=5.90m<sup>3</sup>/h
 
 冷凝器的热负荷：查 78.2℃ 下乙醇和水的汽化潜热分别为 970kJ/kg 和 2311kJ/kg。平均汽化潜热按质量分数加权有：
 
-![图片](https://pic2.zhimg.com/v2-325b4b8424132c55bd869a01c468e082.webp)
+![图片](assets/images/v2-325b4b8424132c55bd869a01c468e082-2e8c063384.webp)
 
 *Q*=*Vr*=（176.48×42.14）×1050.46/3600=2170kW
 
@@ -2016,23 +2016,23 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 （2）按 Smith 法求取允许的空塔气速*u*<sub>max</sub>（即泛点气速*u*<sub>F</sub>）
 
-![图片](https://pic2.zhimg.com/v2-251b36967b43e383ec6a8252c1d5a590.webp)
+![图片](assets/images/v2-251b36967b43e383ec6a8252c1d5a590-08b7da8cb6.webp)
 
 查 Smith 通用关联图 5-40，得*C*<sub>20</sub>=0.097。
 
-负荷因子 　　 ![图片](https://pic4.zhimg.com/v2-a3ed9740bc74dc9f398068ac412eb17a.webp)
+负荷因子 　　 ![图片](assets/images/v2-a3ed9740bc74dc9f398068ac412eb17a-8c776094d5.webp)
 
-泛点气速 　　 ![图片](https://pic1.zhimg.com/v2-4dbc2e6e5c488d2af870fb654e7b8c55.webp)
+泛点气速 　　 ![图片](assets/images/v2-4dbc2e6e5c488d2af870fb654e7b8c55-c5ae4e4cee.webp)
 
 （3）操作气速　取*u*=0.7*u*<sub>max</sub>=0.7×2.340=1.638m/s。
 
 （4）精馏段的塔径
 
-![图片](https://pic1.zhimg.com/v2-9a4e44fbdc0fe9b7ebd41db7837ebe1a.webp)
+![图片](assets/images/v2-9a4e44fbdc0fe9b7ebd41db7837ebe1a-d2f3bc5838.webp)
 
 考虑到浮阀布置和检修方便，圆整取*D*<sub>T</sub>=1200mm，此时的操作气速
 
-![图片](https://pic4.zhimg.com/v2-4c5f5c552d316afdf0fb8525549402c3.webp)
+![图片](assets/images/v2-4c5f5c552d316afdf0fb8525549402c3-b954c6ae9b.webp)
 
 2.精馏段塔板工艺结构尺寸的设计与计算
 
@@ -2048,7 +2048,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 对平直堰*h*<sub>ow</sub>=0.00284*E*（*L*<sub>h</sub>/*L*<sub>w</sub>）<sup>2/3</sup>
 
-由*L*<sub>w</sub>/*D*<sub>T</sub>=0.7 及![图片](https://pic2.zhimg.com/v2-d28c6f83262fcf3efbba528a4d76d728.webp)，查图 5-30 得*E*=1.03，于是：
+由*L*<sub>w</sub>/*D*<sub>T</sub>=0.7 及![图片](assets/images/v2-d28c6f83262fcf3efbba528a4d76d728-fe6c359914.webp)，查图 5-30 得*E*=1.03，于是：
 
 *h*<sub>ow</sub>=0.00284×1.03×（5.90/0.84）<sup>2/3</sup>=0.0107m>0.006m（满足要求）
 
@@ -2056,15 +2056,15 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 ③ 降液管的宽度*W*<sub>d</sub>和降液管的面积*A*<sub>f</sub>　由*L*<sub>w</sub>/*D*<sub>T</sub>=0.7，查弓形降液管几何关系图得*W*<sub>d</sub>/*D*<sub>T</sub>=0.14，*A*<sub>f</sub>/*A*<sub>T</sub>=0.09，即
 
-![图片](https://pic3.zhimg.com/v2-bcb08f2e6fd88d78d2f88533edd895fc.webp)
+![图片](assets/images/v2-bcb08f2e6fd88d78d2f88533edd895fc-312d36fbc6.webp)
 
 液体在降液管内的停留时间为：
 
 *τ*=*A*<sub>f</sub>*H*<sub>T</sub>/*L*<sub>s</sub>=0.102×0.5/0.00164=31.1s>5s（满足要求）
 
-④ 降液管的底隙高度*h*<sub>o</sub>　液体通过降液管底隙的流速一般为 0.07～0.25m/s，取液体通过降液管底隙的流速![图片](https://pic3.zhimg.com/v2-c527ac4dbd19855f81e20dcd73274860.webp)，则
+④ 降液管的底隙高度*h*<sub>o</sub>　液体通过降液管底隙的流速一般为 0.07～0.25m/s，取液体通过降液管底隙的流速![图片](assets/images/v2-c527ac4dbd19855f81e20dcd73274860-25979d478d.webp)，则
 
-![图片](https://pic2.zhimg.com/v2-8dc5c409962073d97414cfca173501cc.webp)*h*<sub>o</sub>不宜小于 0.02～0.025m，本结果满足要求
+![图片](assets/images/v2-8dc5c409962073d97414cfca173501cc-7c85027a21.webp)*h*<sub>o</sub>不宜小于 0.02～0.025m，本结果满足要求
 
 （2）塔板布置
 
@@ -2084,31 +2084,31 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *　　R*=*D*<sub>T</sub>/2-*W*<sub>c</sub>=0.60-0.060=0.540m
 
-![图片](https://pic1.zhimg.com/v2-d8b6674c82cd3af8dd2a899449ca7bfb.webp)
+![图片](assets/images/v2-d8b6674c82cd3af8dd2a899449ca7bfb-48a5e6d79e.webp)
 
 （3）浮阀个数*n*及排列
 
-取 F1 型浮阀，其阀孔直径*d*<sub>o</sub>=39mm，初取阀孔动能因子![图片](https://pic1.zhimg.com/v2-b50082cf29d5b61309d30f504db0a498.webp)，故阀孔的孔速
+取 F1 型浮阀，其阀孔直径*d*<sub>o</sub>=39mm，初取阀孔动能因子![图片](assets/images/v2-b50082cf29d5b61309d30f504db0a498-a5e766abb9.webp)，故阀孔的孔速
 
-![图片](https://pic2.zhimg.com/v2-b3413646e91f3f9b4f1d15d799e6999e.webp)
+![图片](assets/images/v2-b3413646e91f3f9b4f1d15d799e6999e-0235644622.webp)
 
-浮阀个数 　　 ![图片](https://pic4.zhimg.com/v2-77b7f1f1ada92bfd18e70f296bce2ddd.webp)
+浮阀个数 　　 ![图片](assets/images/v2-77b7f1f1ada92bfd18e70f296bce2ddd-81254ffe50.webp)
 
 拟定塔板采用碳钢且按等腰三角形叉排，塔板厚度*δ*=3mm，且*W*<sub>c</sub>=60mm，*W*<sub>s</sub>=75mm。
 
-作等腰三角形叉排时，![图片](https://pic4.zhimg.com/v2-dede95fc2a0319b0a7070af4fbde66de.webp)，按推荐尺寸，此处取*h*=80mm。
+作等腰三角形叉排时，![图片](assets/images/v2-dede95fc2a0319b0a7070af4fbde66de-853fd456bd.webp)，按推荐尺寸，此处取*h*=80mm。
 
 根据初步估算提供的孔心距*t*=75mm、孔数*n*=110 个和叉排高度*h*=80mm 在塔板上布置浮阀，实得浮阀个数为 105 个，见图 5-72。
 
-![图片](https://pic3.zhimg.com/v2-783a349b6f3eb74e28c4fb331faaa4f4.webp)
+![图片](assets/images/v2-783a349b6f3eb74e28c4fb331faaa4f4-3d8208a0cd.webp)
 
 **图 5-72　浮阀在塔板上的排列**
 
 根据在塔板上布置得到的浮阀个数重新计算塔板的各参数。
 
-![图片](https://pic3.zhimg.com/v2-885233e167d4bf38f11fbb3f6c0985a3.webp)
+![图片](assets/images/v2-885233e167d4bf38f11fbb3f6c0985a3-4581a551e2.webp)
 
-动能因子*F*<sub>0</sub>=![图片](https://pic4.zhimg.com/v2-e65c946f1a466ec28175a41cf33bc589.webp)（在经验值范围之内）
+动能因子*F*<sub>0</sub>=![图片](assets/images/v2-e65c946f1a466ec28175a41cf33bc589-49b0de1a85.webp)（在经验值范围之内）
 
 3.精馏段的塔高*Z*<sub>1</sub>
 
@@ -2122,11 +2122,11 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 （1）气体通过干板的压降*h*<sub>c</sub>
 
-![图片](https://pic3.zhimg.com/v2-a59eb28825d93ede1f3cc739d46c2ec7.webp)
+![图片](assets/images/v2-a59eb28825d93ede1f3cc739d46c2ec7-871bb70bc4.webp)
 
 因*u*<sub>0</sub>>*u*<sub>0c</sub>，故应在浮阀全开状态下计算干板压降。
 
-![图片](https://pic4.zhimg.com/v2-8ca91eb61464603937528e9ef66c439e.webp)
+![图片](assets/images/v2-8ca91eb61464603937528e9ef66c439e-7aecfc4151.webp)
 
 （2）气体通过板上液层的压降*h*<sub>e</sub>
 
@@ -2134,7 +2134,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 （3）克服表面张力的压降*h*<sub>σ</sub>（一般情况下可不考虑）
 
-![图片](https://pic2.zhimg.com/v2-8022c73ef3866e58eb0f4b5fa936d150.webp)
+![图片](assets/images/v2-8022c73ef3866e58eb0f4b5fa936d150-ed7b396d64.webp)
 
 （4）气体通过筛板的压降（单板压降）*h*<sub>f</sub>和 Δ*p*<sub>f</sub>
 
@@ -2150,7 +2150,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 根据*ρ*<sub>V</sub>=1.596kg/m<sup>3</sup>及*H*<sub>T</sub>=0.50m 查图 5-37，得*C*<sub>F</sub>=0.125。再根据表 5-13 取*K*=1.0。
 
-![图片](https://pic2.zhimg.com/v2-931db17647ba8b8c3e8cdf3dec9e0979.webp)
+![图片](assets/images/v2-931db17647ba8b8c3e8cdf3dec9e0979-edf44f0b78.webp)
 
 泛点率小于 80％，故不会产生过量的雾沫夹带。
 
@@ -2158,9 +2158,9 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 当阀孔的动能因子*F*<sub>0</sub>小于 5 时将会发生严重漏液，故漏液点的孔速可按*F*<sub>0</sub>=5 计算
 
-![图片](https://pic2.zhimg.com/v2-146e8df6914a435bed5c2c9216d737ea.webp)
+![图片](assets/images/v2-146e8df6914a435bed5c2c9216d737ea-9ac2235611.webp)
 
-稳定性系数![图片](https://pic1.zhimg.com/v2-efe4d6605a91eb05b663e874e07b6901.webp)（不会产生过量液漏）
+稳定性系数![图片](assets/images/v2-efe4d6605a91eb05b663e874e07b6901-0d1447c66e.webp)（不会产生过量液漏）
 
 4.降液管液泛校核
 
@@ -2168,7 +2168,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *H*<sub>d</sub>=*h*<sub>f</sub>+*h*<sub>L</sub>+*h*<sub>d</sub>
 
-![图片](https://pic4.zhimg.com/v2-82cf541f328c58bb0b973a0ff03da1e5.webp)
+![图片](assets/images/v2-82cf541f328c58bb0b973a0ff03da1e5-f8d43b6802.webp)
 
 *H*<sub>d</sub>=0.075+0.060+0.001=0.136m
 
@@ -2186,7 +2186,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 令泛点率*F*=0.80，将相关数据代入式（5-28）得
 
-![图片](https://pic3.zhimg.com/v2-f4713645acfa79085c6255761c14081e.webp)
+![图片](assets/images/v2-f4713645acfa79085c6255761c14081e-8163a6f381.webp)
 
 整理得　　*V*<sub>s</sub>=1.597-26.44*L*<sub>s</sub>　　①
 
@@ -2194,7 +2194,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 **表 5-26　式 ① 中的*V*<sub>s</sub>-*L*<sub>s</sub>关系数据**
 
-![图片](https://pic1.zhimg.com/v2-8c131ac524df0dbab0807e913ebe613e.webp)
+![图片](assets/images/v2-8c131ac524df0dbab0807e913ebe613e-dcf7df63fa.webp)
 
 依据表中数据在图 5-73 中作出雾沫夹带线 ①。
 
@@ -2204,23 +2204,23 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 *Φ*（*H*<sub>T</sub>+*h*<sub>w</sub>）=*h*<sub>f</sub>+*h*<sub>w</sub>+*h*<sub>ow</sub>+*h*<sub>d</sub>
 
-![图片](https://pic3.zhimg.com/v2-7a72441c9e22edd26dfd70e9a7170505.webp)
+![图片](assets/images/v2-7a72441c9e22edd26dfd70e9a7170505-7d4697b531.webp)
 
-![图片](https://pic1.zhimg.com/v2-5033338b8397f000d60d860495f102c1.webp)
+![图片](assets/images/v2-5033338b8397f000d60d860495f102c1-7e9828d065.webp)
 
-![图片](https://pic3.zhimg.com/v2-e27e7edd0ba2e8ffeb8b0f330334f393.webp)
+![图片](assets/images/v2-e27e7edd0ba2e8ffeb8b0f330334f393-044a56b499.webp)
 
-![图片](https://pic2.zhimg.com/v2-7503aa1ba6f51d2e15255fc7d4930a34.webp)
+![图片](assets/images/v2-7503aa1ba6f51d2e15255fc7d4930a34-4f8bbf7e8f.webp)
 
-![图片](https://pic3.zhimg.com/v2-7d4a0744147b715ccf6ad95d9c31010a.webp)
+![图片](assets/images/v2-7d4a0744147b715ccf6ad95d9c31010a-d47266626d.webp)
 
-![图片](https://pic2.zhimg.com/v2-47ce71dd23a57450ded17856c1f70391.webp)　　②
+![图片](assets/images/v2-47ce71dd23a57450ded17856c1f70391-71d568130b.webp)　　②
 
 在操作范围内，任取几个*L*<sub>s</sub>值，依式 ② 算出对应的*V*<sub>s</sub>值列于表 5-27。
 
 **表 5-27　式 ② 中的*V*<sub>s</sub>-*L*<sub>s</sub>关系数据**
 
-![图片](https://pic2.zhimg.com/v2-fe08b36e80b4a971583a3173b3227a5d.webp)
+![图片](assets/images/v2-fe08b36e80b4a971583a3173b3227a5d-b5a9c8e124.webp)
 
 依据表中数据在图 5-73 中作出液泛线 ②。
 
@@ -2228,13 +2228,13 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 当动能因子*F*<sub>0</sub><5 时会产生严重漏液，故取*F*<sub>0</sub>=5 计算漏液点气速，前已算出*u*<sub>om</sub>=3.96m/s，故
 
-![图片](https://pic2.zhimg.com/v2-6fc91f5aa371988a1ab95e8b0d37fb27.webp)　　③
+![图片](assets/images/v2-6fc91f5aa371988a1ab95e8b0d37fb27-8e2f97a8ae.webp)　　③
 
 4.液相负荷下限线
 
 取平堰堰上液层高度*h*<sub>ow</sub>=0.006m，*E*≈1.0。
 
-![图片](https://pic3.zhimg.com/v2-f9a3ae162f819a170ffe1361dfd52467.webp)
+![图片](assets/images/v2-f9a3ae162f819a170ffe1361dfd52467-1b14a21158.webp)
 
 *L*<sub>s，min</sub>=0.000717m<sup>3</sup>/s　　④
 
@@ -2244,7 +2244,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 取*τ*=5s 得液相最大负荷流量为
 
-![图片](https://pic2.zhimg.com/v2-250620b4acd20385f62e0db2ef5ee70d.webp)　　⑤
+![图片](assets/images/v2-250620b4acd20385f62e0db2ef5ee70d-276cdc444a.webp)　　⑤
 
 依式 ⑤ 在图 5-73 中作出液相负荷上限线 ⑤。
 
@@ -2254,7 +2254,7 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 过（0，0）和（0.00164，1.143）两点，在图 5-73 中作出操作线 ⑥。
 
-![图片](https://pic2.zhimg.com/v2-3fdfcda77af8160aaf0df45be7c98d97.webp)
+![图片](assets/images/v2-3fdfcda77af8160aaf0df45be7c98d97-1ed80e1f21.webp)
 
 **图 5-73　精馏段塔板负荷性能**
 
@@ -2262,6 +2262,6 @@ O'connell 法只涉及物系性质（相对挥发度*α*和液相黏度*μ*<sub>
 
 本设计中塔的操作弹性为
 
-![图片](https://pic3.zhimg.com/v2-7083fdac9118897a17d0fd34f5f90969.webp)
+![图片](assets/images/v2-7083fdac9118897a17d0fd34f5f90969-eddbcb3bd3.webp)
 
 提馏段的工艺计算过程与精馏段相同，后续设计参见 5.2.9 节，此处略。
